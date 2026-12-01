@@ -3,567 +3,619 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lee Buyong · L&amp;D Operations</title>
-<meta name="description" content="인력 수급·선발 평가·온보딩·배정·레벨 제도·품질 관리·육성·리텐션까지 — 교육 인력 운영의 전 주기를 구조화하는 이부용의 L&D Operations 포트폴리오.">
+<title>Lee Buyong · L&amp;D · HRD Portfolio</title>
+<meta name="description" content="인력 수급·선발 평가·온보딩·배정·레벨 제도·품질 관리·육성·리텐션까지, 교육 인력 운영의 전 주기를 기준과 시스템으로 설계하는 이부용의 L&amp;D · HRD 포트폴리오.">
+<meta property="og:title" content="Lee Buyong · L&amp;D · HRD Portfolio">
+<meta property="og:description" content="교육 인력이 합류하고 성장하는 전 주기를 기준과 시스템으로 설계합니다.">
+<meta name="theme-color" content="#0A0B0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --bg:#0A0A0A;
-  --section:#111111;
-  --card:#171717;
-  --elev:#202020;
-  --border:#353535;
-  --border-soft:#242424;
-  --text:#F2F2F2;
-  --text-2:#A8A8A8;
-  --muted:#747474;
-  --red:#B83D3D;
-  --red-dim:#7c2d2d;
-  --yellow:#C8A94B;
-  --blue:#8DA6B7;
-  --green:#7FA58A;
-  --maxw:1240px;
-  --gut:24px;
-  --r:12px;
-  --r-sm:9px;
-  --fd:'Fraunces','Pretendard Variable','Pretendard','IBM Plex Sans KR',Georgia,serif;
-  --fk:'Pretendard Variable','Pretendard','IBM Plex Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --fl:'Inter','Pretendard Variable',system-ui,sans-serif;
-  --ease:cubic-bezier(.22,.61,.36,1);
+  --bg:#0A0B0B; --bg-raise:#1D201F;
+  --ink:#F3F5F4; --text-2:#C6CCC9; --mute:#A4ABA7; --dim:#7F8783;
+  --g:#5FE3A1; --g2:#B9F27A; --g-soft:rgba(95,227,161,.14); --on-g:#06140C;
+  --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.16);
+  --glass-fill:linear-gradient(160deg,rgba(255,255,255,.115) 0%,rgba(255,255,255,.045) 45%,rgba(255,255,255,.028) 100%);
+  --sub-fill:linear-gradient(170deg,rgba(255,255,255,.075),rgba(255,255,255,.03));
+  --glass-hl:inset 0 1px 0 rgba(255,255,255,.2),inset 0 -1px 0 rgba(255,255,255,.03);
+  --glass-shadow:0 30px 60px -30px rgba(0,0,0,.85),0 10px 20px -10px rgba(0,0,0,.5);
+  --blur:blur(26px) saturate(1.35);
+  --grad:linear-gradient(135deg,var(--g),var(--g2));
+  --ease:cubic-bezier(.2,.9,.1,1);
+  /* legacy aliases used inline */
+  --red:var(--g); --red-dim:var(--mute);
 }
-/* This portfolio commits to a single dark editorial world by design; every color is painted explicitly so it holds on any host ground. */
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:var(--fk);font-size:16px;line-height:1.72;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;
-  word-break:keep-all;overflow-wrap:break-word;
-}
-img{max-width:100%;display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+html,body{overflow-x:clip}
+body{font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;color:var(--ink);background:var(--bg);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px;line-height:1.6;word-break:keep-all}
 a{color:inherit;text-decoration:none}
-[hidden]{display:none!important}
-::selection{background:rgba(184,61,61,.34);color:#fff}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+ul{list-style:none}
+img{display:block;max-width:100%}
+::selection{background:var(--g);color:var(--on-g)}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em}
+.disp,.en{font-family:'Space Grotesk','Pretendard Variable',Pretendard,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;position:relative;z-index:2}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:6px}
 
-.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
-.sec{padding-block:clamp(64px,9vw,118px);position:relative}
-.sec-alt{background:var(--section)}
-.sec + .sec{border-top:1px solid var(--border-soft)}
+/* ---------- background ---------- */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+  background:radial-gradient(ellipse 120% 70% at 50% -10%,#1F2321 0%,#0D0E0E 50%,#070707 100%)}
+.bg .mesh{position:absolute;inset:-25%;filter:blur(80px);opacity:.85;
+  background:radial-gradient(circle at 78% 18%,rgba(95,227,161,.30),transparent 32%),
+             radial-gradient(circle at 16% 72%,rgba(20,110,72,.42),transparent 36%),
+             radial-gradient(circle at 55% 45%,rgba(140,148,144,.12),transparent 40%);
+  animation:mesh 26s ease-in-out infinite alternate}
+@keyframes mesh{to{transform:translate(-3%,3%) rotate(-6deg) scale(1.06)}}
+.bg .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse 70% 50% at 70% 20%,#000 15%,transparent 75%);mask-image:radial-gradient(ellipse 70% 50% at 70% 20%,#000 15%,transparent 75%)}
+.bg .beam{position:absolute;top:0;width:1px;height:100%;background:linear-gradient(transparent,rgba(95,227,161,.5),transparent);animation:beam 7s ease-in-out infinite}
+.bg .beam.b1{left:62%}.bg .beam.b2{left:18%;animation-delay:3.5s;opacity:.5}
+@keyframes beam{0%,100%{opacity:.08}50%{opacity:.6}}
+.bg .vignette{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55))}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:80;background:var(--grad);box-shadow:0 0 12px var(--g)}
 
-h1,h2,h3,h4,h5{margin:0;font-weight:700;text-wrap:balance;letter-spacing:-.02em}
-.eyebrow{
-  display:flex;align-items:center;gap:12px;margin:0 0 26px;
-  font-family:var(--fl);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
-}
-.eyebrow .num{color:var(--red);font-variant-numeric:tabular-nums}
-.eyebrow .bar{flex:1;height:1px;background:linear-gradient(90deg,var(--border),transparent);max-width:130px}
-.sec-title{font-size:clamp(27px,4.1vw,42px);line-height:1.24;margin-bottom:22px}
-.sec-title .en{font-family:var(--fd);font-weight:600;letter-spacing:-.01em}
-.dim{color:var(--text-2);font-weight:500}
-.lede{color:var(--text-2);font-size:clamp(15px,1.6vw,16.5px);line-height:1.9;max-width:66ch}
-.lede + .lede{margin-top:16px}
-.k-red{color:var(--red)}
-strong{color:var(--text);font-weight:600}
+/* ---------- glass primitive ---------- */
+.glass{position:relative;background:var(--glass-fill);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
+  border-radius:22px;box-shadow:var(--glass-hl),var(--glass-shadow);isolation:isolate}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
+  background:linear-gradient(145deg,rgba(255,255,255,.42),rgba(255,255,255,.08) 35%,rgba(255,255,255,.03) 60%,rgba(95,227,161,.34));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),rgba(95,227,161,.16),transparent 45%);z-index:-1}
+.glass:hover::after{opacity:1}
+.sub{position:relative;background:var(--sub-fill);border:1px solid var(--line);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08);transition:border-color .3s,transform .35s,background .3s}
+.sub:hover{border-color:rgba(95,227,161,.4)}
+.accent{background:linear-gradient(135deg,rgba(95,227,161,.92),rgba(185,242,122,.82))!important;color:var(--on-g)!important;border-color:transparent!important;box-shadow:0 20px 50px -20px rgba(95,227,161,.55)}
 
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+/* ---------- nav ---------- */
+.nav{position:sticky;top:16px;z-index:60;margin-top:16px}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 22px;border-radius:999px}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.brand span{color:var(--g)}
+.brand small{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;color:var(--dim);letter-spacing:.06em}
+.menu{display:flex;gap:2px}
+.menu a{display:block;font-size:13px;color:var(--mute);padding:8px 14px;border-radius:999px;transition:.25s}
+.menu a:hover{color:var(--ink)}
+.menu a.active{background:var(--g-soft);color:var(--g)}
+.nav-cta{font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:999px;transition:.25s}
+.nav-cta:hover{background:var(--g)}
+.burger{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);background:rgba(255,255,255,.05);cursor:pointer;flex-direction:column;gap:4px;align-items:center;justify-content:center}
+.burger span{width:16px;height:1.5px;background:var(--ink);transition:.3s}
+.overlay{position:fixed;inset:0;z-index:70;background:rgba(7,8,8,.86);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);display:flex;align-items:center;padding:0 28px;opacity:0;pointer-events:none;transition:opacity .35s}
+.overlay.open{opacity:1;pointer-events:auto}
+.overlay li a{display:flex;gap:14px;align-items:baseline;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;text-transform:uppercase;letter-spacing:-.03em;padding:8px 0}
+.overlay li a .n{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--g);font-weight:500;letter-spacing:.04em}
+
+/* ---------- hero ---------- */
+.hero{padding:84px 0 20px;position:relative;overflow-x:clip}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:center}
+.meta{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;color:var(--mute);margin-bottom:26px}
+.meta b{color:var(--g);font-weight:500;display:flex;align-items:center;gap:9px}
+.meta b i,.pulse{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 12px var(--g);animation:blink 1.6s infinite;display:inline-block}
+@keyframes blink{50%{opacity:.25}}
+h1.disp{font-size:clamp(52px,7.3vw,112px);line-height:.92;letter-spacing:-.055em;font-weight:700;text-transform:uppercase}
+h1 .line{display:block;overflow:hidden;padding-bottom:.03em;white-space:nowrap}
+h1 .line>span{display:inline-block;animation:rise 1.1s var(--ease) both}
+h1 .line:nth-child(2)>span{animation-delay:.1s}h1 .line:nth-child(3)>span{animation-delay:.2s}
+@keyframes rise{from{transform:translateY(105%)}}
+.o{color:transparent;-webkit-text-stroke:1.6px rgba(243,245,244,.92)}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(95,227,161,.35))}
+.hero-kr{margin-top:34px;font-size:clamp(20px,2vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.45}
+.hero-kr b{color:var(--g)}
+.hero-sub{margin-top:14px;font-size:16px;line-height:1.85;color:var(--text-2);max-width:560px}
+.hero-sub strong{color:var(--ink);font-weight:600}
+.hero-meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-meta span{font-size:12px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text-2)}
+.hero-meta span:first-child{color:var(--g);background:var(--g-soft);border-color:rgba(95,227,161,.3)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+.hero .btn-row{margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:14px 22px;border-radius:14px;color:var(--ink);
+  background:rgba(255,255,255,.07);border:1px solid var(--line-2);backdrop-filter:blur(14px);transition:.3s}
+.btn:hover{border-color:var(--g);color:var(--g)}
+.btn.solid{background:var(--grad);color:var(--on-g);border-color:transparent;box-shadow:0 10px 30px -10px rgba(95,227,161,.7)}
+.btn.solid:hover{color:var(--on-g);transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(95,227,161,.85)}
+.btn .arw{transition:transform .3s}.btn:hover .arw{transform:translateX(3px)}
+
+/* hero stage (photo) */
+.stage{position:relative;height:600px;perspective:1300px}
+.stack{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out}
+.layer{position:absolute}
+.orbit{position:absolute;left:50%;top:47%;width:560px;height:560px;margin:-280px 0 0 -280px;transform:translateZ(-140px);pointer-events:none}
+.orbit .c0{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+.orbit .c1{position:absolute;inset:60px;border-radius:50%;border:1px dashed rgba(95,227,161,.42);animation:spin 30s linear infinite reverse}
+.orbit .ring{position:absolute;inset:0;animation:spin 26s linear infinite}
+.orbit .ring i{position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:rgba(243,245,244,.8)}
+.orbit .ring i.on{background:var(--g);box-shadow:0 0 14px var(--g)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.back{left:22%;top:4%;width:62%;height:84%;transform:translateZ(-80px) rotate(-5deg);opacity:.65}
+.card-main{left:18%;top:2%;width:64%;padding:14px;transform:translateZ(0)}
+.photo{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:linear-gradient(160deg,#1a2a22,#0c0f0e)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.92) contrast(1.03)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,20,12,.55) 100%),linear-gradient(135deg,rgba(95,227,161,.10),transparent 40%);pointer-events:none}
+.photo .fallback{position:absolute;inset:0;display:none;place-items:center;font-family:'Space Grotesk';font-size:72px;font-weight:700;color:var(--g)}
+.photo .badge{position:absolute;left:12px;top:12px;z-index:2;display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 11px;border-radius:999px;
+  background:rgba(10,11,11,.55);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);color:var(--ink)}
+.photo .badge .pulse{width:7px;height:7px}
+.photo .scan{position:absolute;left:0;right:0;height:38%;top:-40%;background:linear-gradient(180deg,transparent,rgba(95,227,161,.12),transparent);animation:scan 6s ease-in-out infinite;z-index:1}
+@keyframes scan{0%{top:-40%}60%,100%{top:110%}}
+.idrow{display:flex;justify-content:space-between;align-items:flex-end;padding:16px 8px 4px}
+.idrow h3{font-family:'Space Grotesk',sans-serif;font-size:22px;letter-spacing:-.02em;line-height:1.1}
+.idrow p{font-size:12.5px;color:var(--mute);margin-top:4px}
+.idrow .live{font-size:11px;color:var(--g)}
+.float1{right:-7%;top:47%;width:206px;padding:16px 18px;transform:translateZ(90px);animation:fl1 6s ease-in-out infinite}
+.float2{left:-5%;bottom:-3%;width:220px;padding:16px 18px;transform:translateZ(120px);animation:fl2 7s ease-in-out infinite}
+@keyframes fl1{50%{margin-top:-12px}}@keyframes fl2{50%{margin-bottom:-12px}}
+.float1 .k,.float2 .k{font-size:10px;color:var(--mute)}
+.float1 b,.float2 b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;letter-spacing:-.03em;line-height:1;margin:6px 0 8px}
+.float1 b i,.float2 b i{font-style:normal;color:var(--g)}
+.float2 small{font-size:11.5px;color:var(--text-2)}
+.spark{height:34px;display:flex;align-items:flex-end;gap:4px}
+.spark i{flex:1;background:linear-gradient(var(--g),rgba(95,227,161,.12));border-radius:3px 3px 0 0;transform-origin:bottom;animation:bar 2.4s ease-in-out infinite alternate}
+.spark i:nth-child(2n){animation-delay:.6s}
+@keyframes bar{from{transform:scaleY(.45)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px}
+.stat{padding:24px 26px;border-left:1px solid rgba(255,255,255,.08)}
+.stat:first-child{border:0}
+.stat .lab{font-size:11px;color:var(--mute);text-transform:uppercase}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:40px;letter-spacing:-.035em;font-weight:600;margin:8px 0 4px;line-height:1}
+.stat b i{font-style:normal;color:var(--g)}
+.stat span.d{font-size:13px;color:var(--text-2);line-height:1.55;display:block}
+.stat .bar{height:2px;background:rgba(255,255,255,.08);margin-top:16px;border-radius:2px;overflow:hidden}
+.stat .bar::after{content:"";display:block;height:100%;width:var(--w);background:var(--grad);animation:grow 2.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{width:0}}
+
+/* marquee */
+.marquee{margin:90px 0 0;overflow:hidden;white-space:nowrap;border-radius:0!important;z-index:2}
+.marquee>div{display:inline-block;padding:22px 0;animation:mq 36s linear infinite;font-size:22px;font-weight:500;text-transform:uppercase;letter-spacing:-.01em}
+.marquee span{margin:0 24px}.marquee .d{color:var(--g)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+.sec{padding:120px 0 40px;position:relative;z-index:2}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--g);text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.eyebrow .num::before{content:"["}.eyebrow .num::after{content:"]"}
+.eyebrow .bar{flex:0 0 60px;height:1px;background:linear-gradient(90deg,var(--g),transparent)}
+.disp-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(40px,6.2vw,88px);font-weight:700;letter-spacing:-.05em;line-height:.95;text-transform:uppercase;margin-bottom:22px}
+.sec-title{font-size:clamp(24px,2.8vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1.35}
+.sec-title .en{font-weight:700;letter-spacing:-.03em}
+.sec-title .dim{color:var(--mute);font-weight:500}
+.hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:17px;line-height:1.9;color:var(--text-2);margin-bottom:16px}
+.lede strong{color:var(--ink);font-weight:600}
+.two-col{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{padding:24px}
+.ic,.si{width:40px;height:40px;border-radius:12px;border:1px solid rgba(95,227,161,.4);display:grid;place-items:center;color:var(--g);background:rgba(95,227,161,.06);flex:none}
+.cap .ic{margin-bottom:34px}
+.cnum,.sn,.rn,.pnum{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--g);letter-spacing:.04em}
+.cap h4{font-size:17px;margin:6px 0 10px;letter-spacing:-.01em}
+.cap p{font-size:14.5px;line-height:1.75;color:var(--text-2)}
+
+/* role */
+.role-info{display:grid;grid-template-columns:repeat(4,1fr);margin:34px 0 26px}
+.role-info>div{padding:22px 24px;border-left:1px solid rgba(255,255,255,.08)}
+.role-info>div:first-child{border:0}
+.lab{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mute);letter-spacing:.05em;text-transform:uppercase}
+.role-info .val{font-size:16px;font-weight:600;margin-top:6px}
+.block{margin-top:34px}
+.block-lab{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--g);letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.block-lab::before{content:"";width:18px;height:1px;background:var(--g)}
+.block>p{font-size:16.5px;line-height:1.9;color:var(--text-2);max-width:880px}
+.flow{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;padding:26px}
+.flow-step{position:relative}
+.marker{display:flex;align-items:center;margin-bottom:14px}
+.marker .dot{width:13px;height:13px;border-radius:50%;border:1.5px solid var(--ink);background:var(--bg);flex:none;position:relative;z-index:1}
+.marker .line{flex:1;height:1px;background:linear-gradient(90deg,rgba(95,227,161,.7),rgba(255,255,255,.12))}
+.flow-step:last-child .line{background:transparent}
+.flow-step .dot{background:var(--g);border-color:var(--g);box-shadow:0 0 12px var(--g)}
+.flow-step h5{font-size:14.5px;margin:4px 0 4px;letter-spacing:-.01em}
+.flow-step p{font-size:12px;color:var(--mute);line-height:1.5}
+.role-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.role-item{padding:24px 26px}
+.role-item h4{font-size:18px;margin:6px 0 14px;letter-spacing:-.015em}
+.role-item li,.tl-col li,.tech-bg li,.cap-lines li,.int-list li{position:relative;padding-left:18px;font-size:14.5px;line-height:1.7;color:var(--text-2);margin-bottom:7px}
+.role-item li::before,.tl-col li::before,.tech-bg li::before,.cap-lines li::before,.int-list li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:1px;transform:rotate(45deg);background:var(--g)}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:4px}
+.tl-col{padding:24px 22px}
+.tm{font-family:'Space Grotesk',sans-serif;font-size:42px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.tl-col:last-child .tm{color:var(--g)}
+.tt{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--g);margin:8px 0 16px;letter-spacing:.04em}
+.tl-col li{font-size:13.5px}
+
+/* cases bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:184px;gap:14px;margin-top:36px}
+.b{padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .35s}
+.b:hover{transform:translateY(-4px)}
+.b.big{grid-column:span 2;grid-row:span 2}
+.b.wide{grid-column:span 2}
+.b .n{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mute);letter-spacing:.05em;text-transform:uppercase;padding-right:44px}
+.b.accent .n{color:#1d3a24}
+.b h4{font-size:17.5px;line-height:1.45;font-weight:600;letter-spacing:-.015em}
+.b.big h4{font-size:28px;letter-spacing:-.025em;line-height:1.32}
+.b .num{font-family:'Space Grotesk',sans-serif;font-size:58px;font-weight:700;letter-spacing:-.045em;line-height:1}
+.b .num small{font-size:18px;font-weight:600;margin-left:2px}
+.b .cap2{font-size:12.5px;color:var(--text-2);margin-top:6px}
+.b.accent .cap2{color:#173322}
+.b .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.b .tags span,.tag{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text-2);text-transform:uppercase}
+.rings{position:absolute;pointer-events:none}
+.rings i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(95,227,161,.38);animation:ping 4s ease-out infinite}
+.rings i:nth-child(2){animation-delay:1.3s}.rings i:nth-child(3){animation-delay:2.6s}
+@keyframes ping{from{transform:scale(.3);opacity:1}to{transform:scale(1.1);opacity:0}}
+.b.big .rings{right:-50px;top:-50px;width:260px;height:260px}
+.b .arrow{position:absolute;right:20px;top:18px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);transition:.3s}
+.b:hover .arrow{background:var(--g);color:var(--on-g);transform:rotate(-45deg)}
+.newb{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 8px;border-radius:999px;background:var(--g);color:var(--on-g);font-weight:500;margin-left:6px;vertical-align:1px}
+
+/* case panel */
+.case{padding-top:60px}
+.case-panel{padding:52px 56px 44px}
+.case-no{display:flex;align-items:flex-end;gap:18px;margin-bottom:14px}
+.case-no .big{font-family:'Space Grotesk',sans-serif;font-size:clamp(72px,9vw,120px);font-weight:700;line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(95,227,161,.85)}
+.case-no .lbl{font-size:12px;color:var(--g);padding-bottom:6px;text-transform:uppercase}
+.case-panel .sec-title{font-size:clamp(24px,2.8vw,36px)}
+.case-head{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.case-head .tag:last-child[class*="live"]{}
+.tag.live{color:var(--g);border-color:rgba(95,227,161,.4);background:var(--g-soft)}
+.case-panel .block:first-of-type{margin-top:30px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:4px;font-size:15px;line-height:1.75;color:var(--text-2);margin-bottom:12px}
+.steps .sc{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--g);background:var(--g-soft);border:1px solid rgba(95,227,161,.25);border-radius:8px;height:24px;width:34px;display:grid;place-items:center;margin-top:2px}
+.out-list{display:grid;gap:8px}
+.out-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;border-radius:14px;background:rgba(255,255,255,.045);border:1px solid var(--line);font-size:14.5px}
+.out-row .nm{display:flex;align-items:center;gap:10px}
+.od{width:6px;height:6px;border-radius:50%;background:var(--g);flex:none;box-shadow:0 0 8px var(--g)}
+.status{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.05em;padding:4px 9px;border-radius:999px;text-transform:uppercase;white-space:nowrap;border:1px solid var(--line-2);color:var(--mute)}
+.status.live{color:var(--on-g);background:var(--g);border-color:var(--g);font-weight:500}
+.status.redacted{color:#E9D58A;border-color:rgba(233,213,138,.35)}
+.insight{border-left:2px solid var(--g);padding:20px 22px;border-radius:0 16px 16px 0;background:linear-gradient(90deg,rgba(95,227,161,.1),rgba(95,227,161,.02))}
+.insight p{font-size:15.5px;line-height:1.85;color:var(--text-2)}
+.insight strong{color:var(--ink)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:38px}
+.metric{padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.metric:first-child{background:linear-gradient(135deg,rgba(95,227,161,.92),rgba(185,242,122,.82));color:var(--on-g);border-color:transparent}
+.metric b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.metric span{font-size:13px;color:var(--text-2)}
+.metric:first-child span{color:#173322}
+.privacy{margin-top:22px;font-size:12.5px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.privacy .lk{filter:grayscale(1)}
+
+/* system */
+.os-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.os{padding:24px}
+.os .ic{margin-bottom:28px}
+.os h4{font-size:17px;margin-bottom:8px}
+.os p{font-size:14.5px;line-height:1.75;color:var(--text-2)}
+.os.hot{border-color:rgba(95,227,161,.5);background:linear-gradient(170deg,rgba(95,227,161,.12),rgba(255,255,255,.03))}
+
+/* differentiator */
+.diff{padding:130px 0 40px;position:relative;z-index:2}
+.diff-band{padding:64px 56px;overflow:hidden}
+.diff-band .rings{right:-120px;top:-120px;width:460px;height:460px}
+.diff-band h2{font-size:clamp(30px,3.8vw,50px);font-weight:700;letter-spacing:-.035em;line-height:1.25;margin-bottom:22px}
+.diff-band>p{font-size:17px;line-height:1.85;color:var(--text-2);max-width:760px;margin-bottom:10px}
+.diff-band>p strong{color:var(--g)}
+.auto-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.auto{padding:22px}
+.at{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--g);letter-spacing:.05em;text-transform:uppercase}
+.auto h5{font-size:16.5px;margin:10px 0 8px}
+.auto p{font-size:14px;line-height:1.7;color:var(--text-2)}
+
+/* skills */
+.skill-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.skill{display:flex;gap:18px;padding:24px}
+.skill h4{font-size:17px;margin:4px 0 8px}
+.skill p{font-size:14.5px;line-height:1.8;color:var(--text-2)}
+.rsub{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--g);letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tool-group{padding:22px}
+.tg{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mute);letter-spacing:.05em;text-transform:uppercase;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--ink)}
+.tech-bg{padding:26px}
+.tech-bg ul{display:grid;grid-template-columns:1fr 1fr;gap:2px 24px;margin-top:16px}
+
+/* documents */
+.doc-note{display:flex;gap:14px;padding:20px 22px;margin:30px 0 10px}
+.doc-note p{font-size:14px;line-height:1.8;color:var(--text-2)}
+.doc-sub{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--g);letter-spacing:.06em;text-transform:uppercase;margin:38px 0 14px;display:flex;align-items:center;gap:12px}
+.doc-sub .bar{flex:1;height:1px;background:var(--line)}
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.doc{padding:24px}
+.doc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.dtype{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--g);text-transform:uppercase;letter-spacing:.05em}
+.doc h5{font-size:17px;margin-bottom:8px}
+.doc p{font-size:14.5px;line-height:1.75;color:var(--text-2)}
+.doc .foot{display:block;margin-top:16px;font-size:12px;color:var(--mute)}
+.int-group{padding:24px}
+.int-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.int-head h4{font-size:17px}
+.cat{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin-top:4px}
+.int-list li{font-size:14px;margin-bottom:5px}
+
+/* resume */
+.resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.resume-grid>div{padding:32px}
+.pill-list{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-size:13px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text-2)}
+.pill.on{background:var(--g-soft);color:var(--g);border-color:rgba(95,227,161,.35)}
+.rec{border-top:1px solid var(--line)}
+.rec-item{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.rec-item .t{font-size:15.5px;font-weight:600}
+.rec-item .s{font-size:13px;color:var(--mute);margin-top:4px}
+.rec-item .r{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-2);white-space:nowrap}
+.cap-lines li{font-size:14.5px;margin-bottom:9px}
+.sec#resume .btn-row{margin-top:30px}
+
+/* contact */
+.contact{padding-bottom:100px}
+.contact-card{padding:64px 56px;overflow:hidden}
+.contact-card .rings{left:-140px;bottom:-160px;width:480px;height:480px}
+.contact-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.contact-card h2{font-size:clamp(28px,3.4vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1.3;margin-bottom:20px}
+.contact-card p{font-size:16px;line-height:1.85;color:var(--text-2)}
+.contact-info{display:grid;gap:8px}
+.ci{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:15px;transition:.25s}
+.ci .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--mute);width:60px;text-transform:uppercase;letter-spacing:.05em}
+.ci .arw{margin-left:auto;color:var(--g)}
+a.ci:hover{border-color:var(--g);background:var(--g-soft)}
+
+footer{position:relative;z-index:2;border-top:1px solid var(--line);padding:30px 0 40px}
+.foot-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.foot-inner p{font-size:12px;color:var(--dim);line-height:1.7;text-align:right}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 
-/* scroll progress bar */
-.progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:90;background:linear-gradient(90deg,var(--red),#e07a72);box-shadow:0 0 12px rgba(184,61,61,.6);transition:width .08s linear}
-
-/* hero headline line reveal */
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
-.hero h1 .ln > i{display:block;font-style:normal;transform:translateY(108%);animation:lnup .95s var(--ease) both}
-.hero h1 .ln:nth-child(2) > i{animation-delay:.12s}
-@keyframes lnup{to{transform:translateY(0)}}
-
-/* process flow: sequential step-in + active dot pulse */
-.flow-step{opacity:0}
-.reveal.in .flow-step,.block.in .flow-step{animation:stepin .55s var(--ease) forwards}
-.flow-step:nth-child(1){animation-delay:.05s}.flow-step:nth-child(2){animation-delay:.13s}
-.flow-step:nth-child(3){animation-delay:.21s}.flow-step:nth-child(4){animation-delay:.29s}
-.flow-step:nth-child(5){animation-delay:.37s}.flow-step:nth-child(6){animation-delay:.45s}
-.flow-step:nth-child(7){animation-delay:.53s}.flow-step:nth-child(8){animation-delay:.61s}
-@keyframes stepin{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
-.flow-step.active .dot{animation:dotpulse 2.4s ease-in-out infinite}
-@keyframes dotpulse{0%,100%{box-shadow:0 0 0 0 rgba(184,61,61,.55)}50%{box-shadow:0 0 0 7px rgba(184,61,61,0)}}
-
-/* pointer tilt */
-.pcard{transform-style:preserve-3d;will-change:transform}
-.pcard .pnum,.pcard h4{transform:translateZ(24px)}
-.tilting{transition:transform .08s linear!important}
-
-/* count-up */
-.count{font-variant-numeric:tabular-nums}
-
-/* buttons */
-.btn{
-  font-family:var(--fl);font-size:14px;font-weight:600;
-  display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;cursor:pointer;
-  border:1px solid var(--border);background:var(--card);color:var(--text);
-  transition:transform .2s var(--ease),border-color .25s,background .25s,box-shadow .25s;
-}
-.btn .arw{color:var(--muted);transition:transform .25s var(--ease),color .25s}
-.btn:hover{transform:translateY(-2px);border-color:var(--red-dim);box-shadow:0 10px 30px -16px rgba(184,61,61,.55)}
-.btn:hover .arw{transform:translate(3px,-3px);color:var(--red)}
-.btn.solid{background:var(--text);color:#0b0b0b;border-color:var(--text)}
-.btn.solid:hover{background:#fff;box-shadow:0 12px 34px -16px rgba(255,255,255,.42)}
-.btn.solid .arw{color:#666}
-.btn-row{display:flex;flex-wrap:wrap;gap:12px}
-
-/* ---------- NAV ---------- */
-.nav{position:sticky;top:0;z-index:70;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.nav.scrolled{background:rgba(10,10,10,.72);backdrop-filter:blur(12px);border-bottom-color:var(--border-soft)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
-.brand{display:flex;align-items:center;gap:11px}
-.brand .lock{display:flex;flex-direction:column;line-height:1.05}
-.brand .name{font-family:var(--fd);font-weight:600;font-size:17px;letter-spacing:0}
-.brand .role{font-family:var(--fk);font-size:10.5px;letter-spacing:.06em;color:var(--muted);margin-top:2px}
-.menu{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0}
-.menu a{position:relative;font-family:var(--fl);font-size:13px;font-weight:500;color:var(--text-2);padding:8px 11px;border-radius:7px;transition:color .2s}
-.menu a:hover{color:var(--text)}
-.menu a.active{color:var(--text)}
-.menu a.active::after{content:"";position:absolute;left:11px;right:11px;bottom:3px;height:2px;background:var(--red);border-radius:2px;animation:slidein .3s var(--ease)}
-@keyframes slidein{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
-.nav-cta{font-family:var(--fl);font-size:13px;font-weight:600;padding:9px 16px;border:1px solid var(--border);border-radius:8px;color:var(--text);transition:border-color .2s,background .2s}
-.nav-cta:hover{border-color:var(--red-dim);background:var(--card)}
-.burger{display:none;background:none;border:1px solid var(--border);border-radius:9px;width:44px;height:40px;cursor:pointer;padding:0}
-.burger span{display:block;width:19px;height:1.6px;background:var(--text);margin:4px auto;transition:.3s}
-.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5.6px) rotate(45deg)}
-.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.6px) rotate(-45deg)}
-
-.overlay{position:fixed;inset:0;z-index:65;background:rgba(8,8,8,.97);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .32s;display:flex;flex-direction:column;justify-content:center;padding:0 32px}
-.overlay.open{opacity:1;pointer-events:auto}
-.overlay ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
-.overlay a{display:flex;align-items:baseline;gap:16px;font-family:var(--fd);font-size:30px;font-weight:600;color:var(--text-2);padding:12px 0;border-bottom:1px solid var(--border-soft);transition:color .2s,padding-left .2s}
-.overlay a:hover{color:var(--text);padding-left:8px}
-.overlay a .n{font-family:var(--fl);font-size:12px;font-weight:600;color:var(--red);letter-spacing:.1em}
-
-/* ---------- HERO ---------- */
-.hero{position:relative;overflow:hidden;padding-block:clamp(56px,8vw,96px)}
-.hero-grid{position:absolute;inset:0;pointer-events:none;opacity:.45;
-  background-image:linear-gradient(var(--border-soft) 1px,transparent 1px),linear-gradient(90deg,var(--border-soft) 1px,transparent 1px);
-  background-size:70px 70px;
-  mask-image:radial-gradient(circle at 78% 34%,#000,transparent 68%);
-  -webkit-mask-image:radial-gradient(circle at 78% 34%,#000,transparent 68%);
-}
-.hero-inner{position:relative;z-index:3;display:grid;grid-template-columns:1.28fr .72fr;gap:56px;align-items:center}
-.hero-label{font-family:var(--fl);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-2);margin-bottom:26px;display:inline-flex;align-items:center;gap:11px}
-.hero-label::before{content:"";width:26px;height:1px;background:var(--red)}
-.hero h1{font-size:clamp(34px,5.6vw,60px);line-height:1.12;letter-spacing:-.03em;margin-bottom:26px;font-weight:700}
-.hero-sub{color:var(--text-2);font-size:clamp(15px,1.8vw,17.5px);line-height:1.85;max-width:52ch}
-.hero-meta{font-family:var(--fl);font-size:13px;color:var(--text-2);letter-spacing:.02em;margin-top:26px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.hero-meta b{color:var(--text);font-weight:600}
-.hero-meta .sep{color:var(--muted)}
-.hero-cta{margin-top:34px}
-
-.hero-arcs{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:142%;aspect-ratio:1;pointer-events:none;z-index:0;opacity:.85}
-.hero-arcs svg{width:100%;height:100%;overflow:visible}
-
-.photo-wrap{position:relative;justify-self:end;width:100%;max-width:340px;aspect-ratio:3/4;z-index:2}
-.photo-glow{position:absolute;inset:-14% -10%;border-radius:50%;pointer-events:none;
-  background:radial-gradient(circle at 50% 42%,rgba(201,169,75,.10),rgba(141,166,183,.05) 48%,transparent 68%)}
-.photo-arc{position:absolute;inset:-9%;pointer-events:none;animation:spin 80s linear infinite}
-.photo-arc svg{width:100%;height:100%;overflow:visible}
-.photo-frame{position:relative;width:100%;height:100%;border-radius:6px;overflow:hidden;border:1px solid var(--border);background:var(--elev);animation:floaty 6s ease-in-out infinite;box-shadow:0 34px 80px -34px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.4)}
-.frame-marks{position:absolute;inset:0;pointer-events:none;z-index:5}
-.frame-marks span{position:absolute;width:15px;height:15px;border:1.5px solid var(--red)}
-.frame-marks .tl{top:-2px;left:-2px;border-right:none;border-bottom:none}
-.frame-marks .tr{top:-2px;right:-2px;border-left:none;border-bottom:none}
-.frame-marks .bl{bottom:-2px;left:-2px;border-right:none;border-top:none}
-.frame-marks .br{bottom:-2px;right:-2px;border-left:none;border-top:none}
-.photo-frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15) contrast(1.02)}
-.photo-fallback{width:100%;height:100%;display:grid;place-items:center;font-family:var(--fd);font-size:64px;font-weight:600;color:var(--muted);
-  background:radial-gradient(circle at 50% 40%,var(--elev),var(--card))}
-.photo-grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E")}
-.photo-badge{position:absolute;left:12px;bottom:12px;z-index:3;font-family:var(--fl);font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--text);
-  background:rgba(10,10,10,.7);backdrop-filter:blur(6px);border:1px solid var(--border);border-radius:8px;padding:7px 11px;display:flex;align-items:center;gap:7px}
-.photo-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-
-.statbar{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;position:relative}
-.statbar div{padding:20px 22px;border-right:1px solid var(--border-soft)}
-.statbar div:last-child{border-right:none}
-.statbar .lab{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
-.statbar .val{font-size:14.5px;color:var(--text);line-height:1.45}
-.statbar .big{font-family:var(--fd);font-size:26px;font-weight:600;line-height:1.1;display:block;margin-bottom:4px}
-
-/* ---------- cards / grids ---------- */
-.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.two-col{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:start}
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;transition:transform .25s var(--ease),border-color .25s,background .25s}
-.card:hover{transform:translateY(-2px);border-color:var(--border);background:var(--elev)}
-.cap .cnum{font-family:var(--fl);font-size:12px;color:var(--red);font-weight:600;letter-spacing:.06em}
-.cap h4{font-size:16.5px;margin:9px 0 10px}
-.cap p{margin:0;color:var(--text-2);font-size:14px;line-height:1.72}
-.cap .ic{width:34px;height:34px;border:1px solid var(--border);border-radius:9px;display:grid;place-items:center;color:var(--text-2);background:var(--elev);margin-bottom:16px}
-
-.role-info{display:flex;flex-wrap:wrap;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin:30px 0 34px}
-.role-info div{flex:1;min-width:150px;padding:18px 22px;border-right:1px solid var(--border-soft)}
-.role-info div:last-child{border-right:none}
-.role-info .lab{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.role-info .val{font-size:15px;color:var(--text)}
-
-.flow{display:flex;align-items:stretch;margin:10px 0 6px}
-.flow-step{flex:1;padding:0 8px;position:relative}
-.flow-step .marker{display:flex;align-items:center;gap:9px;margin-bottom:13px}
-.flow-step .dot{width:11px;height:11px;border-radius:50%;background:var(--elev);border:1.5px solid var(--border);flex:none;z-index:2}
-.flow-step.active .dot{background:var(--red);border-color:var(--red)}
-.flow-step .line{flex:1;height:1px;background:var(--border)}
-.flow-step:last-child .line{background:linear-gradient(90deg,var(--border),transparent)}
-.flow-step .sn{font-family:var(--fl);font-size:10.5px;color:var(--muted);letter-spacing:.08em}
-.flow-step h5{font-size:14px;font-weight:600;margin:0 0 4px}
-.flow-step p{margin:0;font-size:12px;color:var(--text-2);line-height:1.55}
-
-.role-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.role-item{padding:22px;border:1px solid var(--border);border-radius:var(--r);background:var(--card)}
-.role-item .rn{font-family:var(--fl);font-size:12px;color:var(--red);font-weight:600}
-.role-item h4{font-size:16px;margin:8px 0 12px}
-.role-item ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.role-item li{position:relative;padding-left:18px;color:var(--text-2);font-size:13.8px;line-height:1.6}
-.role-item li::before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;background:var(--red);border-radius:1px;transform:rotate(45deg)}
-
-/* timeline */
-.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
-.tl-col{border:1px solid var(--border);border-radius:var(--r);background:var(--card);padding:22px}
-.tl-col .tm{font-family:var(--fd);font-size:24px;font-weight:600}
-.tl-col .tt{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:4px 0 14px;font-weight:600}
-.tl-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.tl-col li{position:relative;padding-left:16px;color:var(--text-2);font-size:13.5px;line-height:1.55}
-.tl-col li::before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:var(--muted)}
-
-/* case preview */
-.case-prev{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.pcard{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--border);border-radius:var(--r);background:var(--card);cursor:pointer;transition:transform .25s var(--ease),border-color .25s,background .25s}
-.pcard:hover{transform:translateY(-2px);border-color:var(--red-dim);background:var(--elev)}
-.pcard .pnum{font-family:var(--fd);font-size:30px;font-weight:600;color:var(--muted);line-height:1}
-.pcard:hover .pnum{color:var(--red)}
-.pcard .ptag{font-family:var(--fl);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.pcard h4{font-size:16px;line-height:1.42}
-.pcard .go{margin-top:auto;font-family:var(--fl);font-size:12.5px;color:var(--text-2);display:flex;align-items:center;gap:7px;transition:color .2s}
-.pcard:hover .go{color:var(--text)}
-.pcard:hover .go .a{transform:translateX(4px)}
-.pcard .go .a{transition:transform .25s var(--ease);color:var(--red)}
-.pcard .new{align-self:flex-start;font-family:var(--fl);font-size:9.5px;font-weight:700;letter-spacing:.1em;color:var(--red);border:1px solid var(--red-dim);border-radius:4px;padding:2px 6px}
-
-/* case detail */
-.case-head{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.tag{font-family:var(--fl);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);border:1px solid var(--border);border-radius:6px;padding:5px 10px;background:var(--card)}
-.tag.live{color:var(--green);border-color:rgba(127,165,138,.4)}
-.block{margin-top:28px}
-.block-lab{font-family:var(--fl);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:13px;display:flex;align-items:center;gap:9px}
-.block-lab::before{content:"";width:14px;height:1px;background:var(--red)}
-.block p{margin:0;color:var(--text-2);font-size:15px;line-height:1.85;max-width:72ch}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.steps li{display:flex;gap:14px;align-items:flex-start;color:var(--text-2);font-size:14.5px;line-height:1.6}
-.steps li .sc{font-family:var(--fl);font-size:11px;font-weight:600;color:var(--red);border:1px solid var(--border);border-radius:5px;padding:3px 7px;flex:none;margin-top:2px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
-.out-list{display:flex;flex-direction:column;gap:9px}
-.out-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:9px;background:var(--card)}
-.out-row .nm{font-size:14px;color:var(--text);display:flex;align-items:center;gap:9px}
-.out-row .nm .od{width:5px;height:5px;border-radius:50%;background:var(--yellow);flex:none}
-.insight{border-left:2px solid var(--yellow);background:linear-gradient(90deg,rgba(200,169,75,.07),transparent);padding:18px 22px;border-radius:0 var(--r-sm) var(--r-sm) 0}
-.insight p{color:var(--text);font-size:15px;line-height:1.85;margin:0;max-width:74ch}
-.privacy{font-family:var(--fl);font-size:12.5px;color:var(--muted);margin-top:20px;display:flex;gap:9px;align-items:flex-start;line-height:1.65;max-width:78ch}
-.privacy .lk{flex:none;margin-top:1px}
-.metrics{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.metric{border:1px solid var(--border);border-radius:10px;background:var(--card);padding:12px 16px;min-width:140px}
-.metric b{display:block;font-family:var(--fd);font-size:22px;font-weight:600;color:var(--text);line-height:1.15}
-.metric span{font-size:12px;color:var(--text-2)}
-
-/* status pill */
-.status{font-family:var(--fl);font-size:10px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px;border-radius:5px;white-space:nowrap;flex:none}
-.status.public{color:var(--yellow);border:1px solid rgba(200,169,75,.4);background:rgba(200,169,75,.08)}
-.status.redacted{color:var(--blue);border:1px solid rgba(141,166,183,.38);background:rgba(141,166,183,.08)}
-.status.internal{color:var(--muted);border:1px solid var(--border);background:transparent}
-.status.live{color:var(--green);border:1px solid rgba(127,165,138,.4);background:rgba(127,165,138,.08)}
-
-/* operating system */
-.os-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.os{padding:24px;border:1px solid var(--border);border-radius:var(--r);background:var(--card);position:relative}
-.os.hot{background:#252525;border-color:var(--red-dim)}
-.os .ic{width:32px;height:32px;border:1px solid var(--border);border-radius:8px;display:grid;place-items:center;color:var(--text-2);background:var(--elev);margin-bottom:14px}
-.os.hot .ic{border-color:var(--red-dim);color:var(--red)}
-.os h4{font-family:var(--fl);font-size:14px;letter-spacing:.02em;margin-bottom:9px}
-.os p{margin:0;font-size:13.5px;color:var(--text-2);line-height:1.68}
-
-/* differentiator */
-.diff{position:relative;overflow:hidden;background:var(--section);padding-block:clamp(72px,10vw,130px)}
-.diff-glow{position:absolute;top:-14%;right:-6%;width:min(560px,44vw);aspect-ratio:1;pointer-events:none;opacity:.85}
-.diff-glow .bloom{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(201,169,75,.07),rgba(141,166,183,.04) 46%,transparent 66%)}
-.diff-glow svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.diff h2{position:relative;font-size:clamp(28px,4.6vw,50px);line-height:1.2;margin-bottom:26px;max-width:20ch}
-.diff h2 .en{font-family:var(--fd);font-weight:600}
-.diff p{position:relative;color:var(--text-2);font-size:clamp(15px,1.7vw,17px);line-height:1.9;max-width:70ch}
-.diff p + p{margin-top:16px}
-.auto-list{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
-.auto{border:1px solid var(--border);border-radius:var(--r-sm);background:rgba(23,23,23,.8);padding:18px}
-.auto h5{font-size:14.5px;margin:0 0 6px}
-.auto p{font-size:13px!important;line-height:1.6!important;margin:0!important}
-.auto .at{font-family:var(--fl);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px;display:block}
-
-/* skills */
-.skill-list{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.skill{display:flex;gap:16px}
-.skill .si{width:38px;height:38px;flex:none;border:1px solid var(--border);border-radius:10px;display:grid;place-items:center;color:var(--text-2);background:var(--card)}
-.skill .sn{font-family:var(--fl);font-size:11px;color:var(--red);font-weight:600;letter-spacing:.05em}
-.skill h4{font-size:15.5px;margin:5px 0 8px}
-.skill p{margin:0;color:var(--text-2);font-size:13.6px;line-height:1.68}
-.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
-.tool-group{border:1px solid var(--border);border-radius:var(--r);background:var(--card);padding:20px}
-.tool-group .tg{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--fl);font-size:12.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:var(--elev);color:var(--text-2)}
-.tech-bg{margin-top:14px;border:1px solid var(--border);border-radius:var(--r);background:var(--card);padding:24px}
-.tech-bg .tg{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.tech-bg ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
-.tech-bg li{position:relative;padding-left:16px;color:var(--text-2);font-size:13.5px;line-height:1.55}
-.tech-bg li::before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;background:var(--muted);border-radius:50%}
-
-/* documents */
-.doc-note{border:1px solid var(--border-soft);background:var(--card);border-radius:var(--r);padding:18px 22px;margin-bottom:26px;display:flex;gap:12px;align-items:flex-start}
-.doc-note .lk{color:var(--yellow);flex:none;margin-top:2px}
-.doc-note p{margin:0;font-size:13.5px;color:var(--text-2);line-height:1.72}
-.doc-sub{font-family:var(--fl);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:34px 0 15px;display:flex;align-items:center;gap:12px}
-.doc-sub .bar{flex:1;height:1px;background:var(--border-soft)}
-.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.doc{border:1px solid var(--border);border-radius:var(--r-sm);background:var(--card);padding:18px;display:flex;flex-direction:column;gap:8px;min-height:130px;transition:transform .22s var(--ease),border-color .22s,background .22s}
-a.doc{cursor:pointer}
-a.doc:hover{transform:translateY(-2px);border-color:var(--red-dim);background:var(--elev)}
-.doc-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.doc .dtype{font-family:var(--fl);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
-.doc h5{font-size:14.5px;line-height:1.35}
-.doc p{margin:0;font-size:12.3px;color:var(--text-2);line-height:1.55;flex:1}
-.doc .foot{font-family:var(--fl);font-size:12px;color:var(--text);display:flex;align-items:center;gap:7px}
-.doc .foot.mute{color:var(--muted)}
-.int-groups{margin-top:2px}
-.int-group{padding:24px}
-.int-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px;padding-bottom:15px;border-bottom:1px solid var(--border-soft)}
-.int-head h4{font-size:15.5px}
-.int-head .cat{font-family:var(--fl);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:5px}
-.int-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.int-list li{position:relative;padding-left:16px;color:var(--text-2);font-size:14px;line-height:1.55}
-.int-list li::before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:var(--muted)}
-
-/* resume */
-.resume-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:44px}
-.rsub{font-family:var(--fl);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:15px}
-.pill-list{display:flex;flex-wrap:wrap;gap:8px}
-.pill{font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text-2)}
-.pill.on{border-color:var(--red-dim);color:var(--text)}
-.cap-lines{list-style:none;margin:0;padding:0;display:grid;gap:11px}
-.cap-lines li{display:flex;gap:12px;align-items:flex-start;color:var(--text-2);font-size:14px;line-height:1.55}
-.cap-lines li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red);flex:none;margin-top:8px}
-.rec{margin-top:26px}
-.rec-item{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--border-soft)}
-.rec-item:last-child{border-bottom:none}
-.rec-item .l .t{font-size:15px;color:var(--text);font-weight:600}
-.rec-item .l .s{font-size:13px;color:var(--text-2);margin-top:3px}
-.rec-item .r{font-family:var(--fl);font-size:12.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
-
-/* contact */
-.contact{position:relative;overflow:hidden}
-.contact-card{position:relative;border:1px solid var(--border);border-radius:8px;overflow:hidden;
-  background:linear-gradient(118deg,#141312 0%,#181312 52%,#1f1513 100%);padding:clamp(36px,6vw,64px)}
-.contact-card .cglow{position:absolute;right:-8%;top:-34%;width:52%;aspect-ratio:1;pointer-events:none;opacity:.9}
-.contact-card .cglow .bloom{position:absolute;inset:14%;border-radius:50%;background:radial-gradient(circle,rgba(184,61,61,.10),transparent 64%)}
-.contact-card .cglow svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.contact-card .cmarks span{position:absolute;width:16px;height:16px;border:1.5px solid var(--red);z-index:3;opacity:.7}
-.contact-card .cmarks .tl{top:14px;left:14px;border-right:none;border-bottom:none}
-.contact-card .cmarks .br{bottom:14px;right:14px;border-left:none;border-top:none}
-.contact-inner{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
-.contact h2{font-size:clamp(26px,4.2vw,44px);line-height:1.24;margin-bottom:22px}
-.contact h2 .en{font-family:var(--fd);font-weight:600}
-.contact p{color:var(--text-2);font-size:15.5px;line-height:1.9;max-width:52ch;margin:0}
-.contact-info{display:flex;flex-direction:column;gap:10px}
-.ci{display:flex;align-items:center;gap:12px;font-family:var(--fl);font-size:14px;color:var(--text-2);border:1px solid var(--border);border-radius:11px;padding:14px 18px;background:rgba(10,10,10,.4);transition:border-color .2s,color .2s,transform .2s}
-a.ci:hover{color:var(--text);border-color:var(--red-dim);transform:translateY(-2px)}
-.ci .k{color:var(--muted);font-size:11px;letter-spacing:.09em;text-transform:uppercase;width:64px;flex:none}
-.ci .arw{margin-left:auto;color:var(--red)}
-
-footer{border-top:1px solid var(--border-soft);padding-block:30px}
-.foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
-.foot-inner p{margin:0;font-family:var(--fl);font-size:12px;color:var(--muted);line-height:1.6}
-.foot-inner .brand .name{font-size:15px}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .reveal{opacity:1!important;transform:none!important;transition:none}
-  .photo-glow,.photo-arc,.photo-frame,.diff-glow,.contact-card .cglow{animation:none!important}
-  .hero h1 .ln > i{transform:none!important;animation:none!important}
-  .flow-step{opacity:1!important;animation:none!important}
-  .flow-step.active .dot{animation:none!important}
-  .progress{display:none}
-  *{transition:none!important}
-}
-
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
-  .case-prev{grid-template-columns:repeat(2,1fr)}
-  .flow{flex-wrap:wrap;row-gap:22px}
-  .flow-step{flex:1 1 25%}
+  .flow{grid-template-columns:repeat(4,1fr);row-gap:24px}
+  .tl{grid-template-columns:repeat(2,1fr)}
+  .float1{right:-2%}.float2{left:-2%}
 }
-@media (max-width:980px){
-  .hero-arcs{display:none}
-  .hero-inner{grid-template-columns:1fr;gap:40px}
-  .photo-wrap{order:-1;justify-self:center;max-width:240px}
-  .two-col{grid-template-columns:1fr;gap:32px}
-  .grid-4{grid-template-columns:repeat(2,1fr)}
-  .os-grid,.auto-list{grid-template-columns:repeat(2,1fr)}
-  .skill-list{grid-template-columns:1fr}
-  .resume-grid{grid-template-columns:1fr;gap:34px}
-  .contact-inner{grid-template-columns:1fr;gap:32px}
-  .tl{grid-template-columns:1fr}
-  .statbar{grid-template-columns:repeat(2,1fr)}
-  .statbar div:nth-child(2){border-right:none}
-  .statbar div:nth-child(1),.statbar div:nth-child(2){border-bottom:1px solid var(--border-soft)}
+@media (max-width:960px){
+  .menu,.nav-cta{display:none}.burger{display:flex}
+  .hero{padding-top:56px}
+  .hero-inner{grid-template-columns:1fr;gap:20px}
+  .stage{height:560px;max-width:520px;margin:0 auto;width:100%}
+  .orbit{width:480px;height:480px;margin:-240px 0 0 -240px}
+  .stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08)}
+  .two-col{grid-template-columns:1fr;gap:28px}
+  .grid-4{grid-template-columns:1fr 1fr}
+  .role-info{grid-template-columns:1fr 1fr}.role-info>div:nth-child(3){border-left:0}
+  .role-list,.skill-list,.resume-grid,.doc-grid,.grid-2{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr 1fr}.b.big{grid-row:span 2}
+  .os-grid,.auto-list,.tools{grid-template-columns:1fr 1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .case-panel,.diff-band,.contact-card{padding:40px 30px}
+  .contact-inner{grid-template-columns:1fr;gap:30px}
 }
-@media (max-width:768px){
-  :root{--gut:18px}
-  .menu,.nav-cta{display:none}
-  .burger{display:block}
-  .grid-3,.grid-4,.os-grid,.auto-list,.doc-grid,.case-prev,.role-list,.tools,.tech-bg ul{grid-template-columns:1fr}
-  .grid-2{grid-template-columns:1fr}
-  .role-info div{flex:1 1 100%;border-right:none;border-bottom:1px solid var(--border-soft)}
-  .role-info div:last-child{border-bottom:none}
-  .flow{flex-direction:column;flex-wrap:nowrap;row-gap:0;padding-left:6px}
-  .flow-step{flex:1;padding:0 0 22px 26px;border-left:1px solid var(--border);margin-left:5px}
-  .flow-step:last-child{border-left-color:transparent}
-  .flow-step .marker{margin-bottom:7px}
-  .flow-step .dot{position:absolute;left:-6px;top:2px}
-  .flow-step .line{display:none}
-  .overlay a{font-size:24px}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav-inner{padding:8px 8px 8px 18px}
+  h1.disp{font-size:clamp(46px,14vw,64px)}
+  .stage{height:500px}
+  .card-main{left:12%;width:76%}
+  .back{left:16%;width:70%}
+  .orbit{width:380px;height:380px;margin:-190px 0 0 -190px}
+  .float1{right:0;top:auto;bottom:26%;width:140px;padding:12px 14px}
+  .float2{left:0;bottom:2%;width:140px;padding:12px 14px}
+  .float1 b,.float2 b{font-size:26px}
+  .float1 .spark{display:none}.float2 small{display:none}
+  .stat{padding:18px}.stat b{font-size:32px}
+  .flow{grid-template-columns:1fr 1fr;padding:20px}
+  .grid-4,.os-grid,.auto-list,.tools,.tl,.metrics{grid-template-columns:1fr}
+  .role-info{grid-template-columns:1fr}.role-info>div{border-left:0!important;border-bottom:1px solid rgba(255,255,255,.08)}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto}
+  .b,.b.big,.b.wide{grid-column:auto;grid-row:auto;min-height:150px;gap:24px}
+  .b.big{min-height:240px}
+  .b.big h4{font-size:22px}
+  .case-panel,.diff-band,.contact-card{padding:30px 20px;border-radius:20px}
+  .steps li{grid-template-columns:40px 1fr}
+  .tech-bg ul{grid-template-columns:1fr}
+  .resume-grid>div{padding:24px}
+  .rec-item{flex-direction:column;gap:4px}
+  .marquee>div{font-size:17px}
+  .foot-inner p{text-align:left}
 }
-@media (max-width:440px){
-  .grid-4{grid-template-columns:1fr}
-  .statbar{grid-template-columns:1fr}
-  .statbar div{border-right:none;border-bottom:1px solid var(--border-soft)}
-  .statbar div:last-child{border-bottom:none}
+
+/* ===== light layout overrides ===== */
+.bg .mesh{animation:none;opacity:.55}
+.glass::after{display:none}
+.glass{box-shadow:var(--glass-hl),0 24px 50px -30px rgba(0,0,0,.8)}
+.brand{font-family:'Pretendard Variable',Pretendard,sans-serif;font-size:16px;font-weight:700;letter-spacing:-.02em;gap:4px}
+.brand .en-n{color:var(--g);font-weight:500;font-size:14px;letter-spacing:0}
+h1.disp{font-size:clamp(48px,6.6vw,100px)}
+.hero{padding:88px 0 10px}
+.hero-inner{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px}
+.profile{display:flex;justify-content:flex-end}
+.profile-card{width:100%;max-width:380px;padding:14px 14px 8px}
+.profile-card .photo{aspect-ratio:4/5}
+.profile-card .idrow{padding:18px 8px 10px}
+.profile-card h3{font-family:'Pretendard Variable',Pretendard,sans-serif;font-size:22px;letter-spacing:-.02em}
+.profile-card h3 span{font-family:'Space Grotesk',sans-serif;font-size:15px;color:var(--mute);font-weight:500;margin-left:6px}
+.kv{border-top:1px solid var(--line);margin:4px 8px 0}
+.kv>div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.kv>div:last-child{border:0}
+.kv dt{font-size:11px;color:var(--mute);text-transform:uppercase}
+.kv dd{color:var(--ink);text-align:right}
+.stats{margin-top:64px}
+.sec{padding:140px 0 20px}
+.sec + .sec:not(.case)::before,.diff::before{content:"";position:absolute;top:60px;left:50%;transform:translateX(-50%);width:min(1136px,calc(100% - 64px));height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.14),transparent)}
+.disp-title{font-size:clamp(34px,4.6vw,60px);margin-bottom:16px;color:var(--ink)}
+.sec-title{margin-bottom:6px}
+
+/* cases overview */
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.case-card{display:grid;grid-template-columns:64px 1fr 36px;gap:16px;align-items:center;padding:24px 22px}
+.case-card:hover{transform:translateY(-3px);background:linear-gradient(170deg,rgba(95,227,161,.09),rgba(255,255,255,.03))}
+.case-card .cn{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;letter-spacing:-.05em;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--g)}
+.case-card .cc{display:block;font-size:11px;color:var(--g);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.case-card h4{font-size:16.5px;line-height:1.5;font-weight:600;letter-spacing:-.015em}
+.case-card .arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:14px;border:1px solid var(--line-2);transition:.3s}
+.case-card:hover .arrow{background:var(--g);border-color:var(--g);color:var(--on-g)}
+
+/* case detail: one item per row */
+.case{padding-top:80px}
+.case-panel{padding:48px 52px 40px}
+.case-panel .two-col,.case-panel .two-col>div:not(.block){display:contents}
+.case-panel .block{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;margin:0!important;padding:28px 0;border-top:1px solid var(--line)}
+.case-panel .block:first-of-type{margin-top:32px!important}
+.case-panel .block-lab{margin:4px 0 0;font-size:12.5px;align-self:start}
+.case-panel .block>p{max-width:none}
+.case-panel .metrics{margin-top:0}
+.case-panel .out-list{grid-template-columns:1fr 1fr}
+.case-panel .privacy{border-top:1px solid var(--line);padding-top:20px;margin-top:0}
+.diff-band{padding:56px 52px}
+.contact-card{padding:56px 52px}
+
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr}
+  .profile{justify-content:center}
+  .case-grid{grid-template-columns:1fr}
+  .case-panel{padding:36px 28px}
+  .case-panel .block{grid-template-columns:1fr;gap:14px}
+  .case-panel .out-list{grid-template-columns:1fr}
 }
+@media (max-width:600px){
+  .brand{font-size:14.5px}.brand .en-n{font-size:12px}
+  .profile-card{max-width:340px}
+  .case-card{grid-template-columns:48px 1fr;padding:20px 18px}
+  .case-card .cn{font-size:32px}
+  .case-card .arrow{display:none}
+  .case-panel{padding:28px 20px}
+  .sec{padding-top:110px}
+}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><div class="mesh"></div></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a href="#intro" class="brand" aria-label="Lee Buyong 홈">
-      <span class="lock"><span class="name">Lee Buyong</span><span class="role">포트폴리오</span></span>
-    </a>
-    <nav aria-label="주요 메뉴">
-      <ul class="menu" id="menu">
-        <li><a href="#intro">Intro</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#cases">Case Studies</a></li>
-        <li><a href="#system">Operating System</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#documents">Documents</a></li>
-        <li><a href="#resume">Resume</a></li>
-      </ul>
-    </nav>
-    <a href="#contact" class="nav-cta">Contact</a>
-    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="overlay"><span></span><span></span><span></span></button>
+  <div class="wrap">
+    <div class="nav-inner glass">
+      <a href="#intro" class="brand" aria-label="이부용 포트폴리오 홈">이부용<span class="en-n">(LeeBuYong)</span> 포트폴리오</a>
+      <nav aria-label="주요 메뉴">
+        <ul class="menu" id="menu">
+          <li><a href="#intro">Index</a></li>
+          <li><a href="#experience">Scope</a></li>
+          <li><a href="#cases">Cases</a></li>
+          <li><a href="#system">System</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#documents">Docs</a></li>
+          <li><a href="#resume">Resume</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="nav-cta">Contact</a>
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="overlay"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="모바일 메뉴">
   <nav aria-label="모바일 메뉴"><ul>
-    <li><a href="#intro"><span class="n">00</span> Intro</a></li>
-    <li><a href="#experience"><span class="n">02</span> Experience</a></li>
-    <li><a href="#cases"><span class="n">03</span> Case Studies</a></li>
-    <li><a href="#system"><span class="n">04</span> Operating System</a></li>
-    <li><a href="#skills"><span class="n">05</span> Skills</a></li>
-    <li><a href="#documents"><span class="n">06</span> Documents</a></li>
-    <li><a href="#resume"><span class="n">07</span> Resume</a></li>
-    <li><a href="#contact"><span class="n">→</span> Contact</a></li>
+    <li><a href="#intro"><span class="n">00</span>Index</a></li>
+    <li><a href="#about"><span class="n">01</span>Positioning</a></li>
+    <li><a href="#experience"><span class="n">02</span>Scope</a></li>
+    <li><a href="#cases"><span class="n">03</span>Cases</a></li>
+    <li><a href="#system"><span class="n">04</span>System</a></li>
+    <li><a href="#skills"><span class="n">05</span>Skills</a></li>
+    <li><a href="#documents"><span class="n">06</span>Docs</a></li>
+    <li><a href="#resume"><span class="n">07</span>Resume</a></li>
+    <li><a href="#contact"><span class="n">→</span>Contact</a></li>
   </ul></nav>
 </div>
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="intro">
-  <div class="hero-grid"></div>
-  <div class="wrap hero-inner">
-    <div>
-      <div class="hero-label reveal in">L&amp;D Operations Portfolio / 2026</div>
-      <h1><span class="ln"><i>교육 인력 운영의 흐름을</i></span><span class="ln"><i>더 명확하게 만듭니다.</i></span></h1>
-      <p class="hero-sub reveal in d2">강사·기술튜터·운영 매니저의 <strong>수급과 선발</strong>부터 온보딩, 현장 배정, 레벨·계약 제도, 품질 관리, <strong>육성과 리텐션</strong>까지. 교육 인력이 합류하고 성장하는 전 주기를 기준과 시스템으로 구조화합니다.</p>
-      <div class="hero-meta reveal in d3"><b>Team Sparta · AX교육팀</b><span class="sep">·</span><b>L&amp;D Manager</b><span class="sep">·</span>2026.07 — Present</div>
-      <div class="btn-row hero-cta reveal in d4">
-        <a href="#cases" class="btn solid">주요 사례 보기 <span class="arw">↓</span></a>
-        <a href="#resume" class="btn">이력서 보기 <span class="arw">↓</span></a>
-      </div>
-    </div>
-    <div class="photo-wrap reveal in d2">
-      <div class="hero-arcs" aria-hidden="true">
-        <svg viewBox="0 0 500 500" fill="none">
-          <circle cx="250" cy="250" r="234" stroke="#353535" stroke-width="1"/>
-          <path d="M250 16 A234 234 0 0 1 484 250" stroke="#7c2d2d" stroke-width="1.4"/>
-          <circle cx="250" cy="16" r="4" fill="#B83D3D"/>
-          <circle cx="484" cy="250" r="3" fill="#747474"/>
-        </svg>
-      </div>
-      <div class="photo-glow" aria-hidden="true"></div>
-      <div class="photo-arc" aria-hidden="true">
-        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="none" stroke="#353535" stroke-width=".5" stroke-dasharray="60 250"/><circle cx="50" cy="50" r="49" fill="none" stroke="#B83D3D" stroke-width=".5" stroke-dasharray="8 300" stroke-dashoffset="-70"/></svg>
-      </div>
-      <div class="photo-frame">
-        <img src="IDphoto.jpg" alt="이부용 프로필 사진" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-        <div class="photo-fallback" style="display:none" aria-hidden="true">LB</div>
-        <div class="photo-grain" aria-hidden="true"></div>
-        <div class="photo-badge"><span class="dot"></span>이부용 · Lee Buyong</div>
-      </div>
-      <div class="frame-marks" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
-    </div>
-  </div>
   <div class="wrap">
-    <div class="statbar reveal">
-      <div><div class="lab">지원 서류 검토</div><div class="val"><span class="big"><span class="count" data-count="130">130</span>건+</span>표준 평가 기준 기반 심사</div></div>
-      <div><div class="lab">HRD 운영 영역</div><div class="val"><span class="big">8개</span>수급·선발·온보딩·배정·제도·품질·육성·리텐션</div></div>
-      <div><div class="lab">운영 기준 문서</div><div class="val"><span class="big">v3+</span>평가·아웃보딩·배정 기준 버전 관리</div></div>
-      <div><div class="lab">진행 중 프로젝트</div><div class="val"><span class="big">3건</span>상시 온보딩 · 승급 아카데미 · 네트워킹 데이</div></div>
+    <div class="hero-inner">
+      <div>
+        <div class="meta mono"><b><i></i>L&amp;D · HRD PORTFOLIO</b><span>2026</span><span>SEOUL, KR</span></div>
+        <h1 class="disp" aria-label="Talent Growth by System">
+          <span class="line"><span>Talent</span></span>
+          <span class="line"><span class="o">Growth</span></span>
+          <span class="line"><span>by <span class="g">System.</span></span></span>
+        </h1>
+        <p class="hero-kr">교육 인력이 합류하고 성장하는 전 주기를<br><b>기준과 시스템</b>으로 설계합니다.</p>
+        <p class="hero-sub">강사·기술튜터·운영 매니저의 <strong>수급과 선발</strong>부터 온보딩, 현장 배정, 레벨·계약 제도, 품질 관리, <strong>육성과 리텐션</strong>까지 하나의 흐름으로 연결하고, 반복되는 운영 문제는 직접 도구로 만들어 해결합니다.</p>
+        <div class="btn-row">
+          <a href="#cases" class="btn solid">사례 보기 <span class="arw">→</span></a>
+          <a href="#resume" class="btn">이력서 <span class="arw">↓</span></a>
+        </div>
+      </div>
+
+      <div class="profile">
+        <div class="glass profile-card">
+          <div class="photo">
+            <img src="IDphoto.jpg" alt="이부용 프로필 사진" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+            <div class="fallback" aria-hidden="true">LB</div>
+            <span class="badge mono"><span class="pulse"></span>OPEN TO L&amp;D · HRD</span>
+          </div>
+          <div class="idrow"><div><h3>이부용 <span>Lee Buyong</span></h3><p>L&amp;D Manager · HRD</p></div></div>
+          <dl class="kv">
+            <div><dt class="mono">Focus</dt><dd>교육 인력 채용 · 온보딩 · 육성</dd></div>
+            <div><dt class="mono">Now</dt><dd>팀스파르타 AX교육팀</dd></div>
+            <div><dt class="mono">Since</dt><dd>2026.07 —</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass stats reveal">
+      <div class="stat"><span class="lab mono">Applications reviewed</span><b><span class="count" data-count="130">130</span><i>+</i></b><span class="d">표준 평가 기준 기반 서류 심사</span><div class="bar" style="--w:86%"></div></div>
+      <div class="stat"><span class="lab mono">HRD scope</span><b>8<i>개</i></b><span class="d">수급·선발·온보딩·배정·제도·품질·육성·리텐션</span><div class="bar" style="--w:100%"></div></div>
+      <div class="stat"><span class="lab mono">Sourcing reply</span><b><span class="count" data-count="66">66</span><i>%</i></b><span class="d">제안 38 → 회신 25 → 미팅 11 → 시연 7</span><div class="bar" style="--w:66%"></div></div>
+      <div class="stat"><span class="lab mono">Academy pilot</span><b><span class="count" data-count="19">19</span><i>명</i></b><span class="d">대면 시연 운영 → 2027 정규 과정</span><div class="bar" style="--w:82%"></div></div>
     </div>
   </div>
 </section>
 
 <!-- ============ 01 POSITIONING ============ -->
-<section class="sec sec-alt" id="about">
+<section class="sec" id="about">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">01</span> / Positioning <span class="bar"></span></p>
+    <div class="disp-title reveal" aria-hidden="true">People <span class="o">grow</span><br>by <span class="g">design.</span></div>
     <div class="two-col">
-      <div><h2 class="sec-title reveal">사람이 합류하고 성장하는 과정을<br><span class="k-red">기준과 시스템으로 설계</span>합니다.</h2></div>
+      <div><h2 class="sec-title reveal">사람이 합류하고 성장하는 과정을<br><span class="hl">기준과 시스템으로 설계</span>합니다.</h2></div>
       <div>
         <p class="lede reveal">교육 인력 운영은 채용 공고를 올리고 안내 메일을 보내는 데서 끝나지 않습니다. 어떤 인력이 부족한지, 어떤 기준으로 선발할지, 합류 후 무엇을 숙지해야 하는지, 어떤 활동이 승급과 재계약으로 이어지는지가 <strong>하나의 흐름</strong>으로 연결되어야 합니다.</p>
         <p class="lede reveal d1">저는 강사·기술튜터·운영 매니저의 <strong>수급 분석, 소싱, 서류 심사, 인터뷰 운영</strong>을 담당하며, 선발 평가 기준과 채용 트래킹 시스템을 직접 설계·자동화했습니다.</p>
-        <p class="lede reveal d2">합류 이후에는 온보딩 체계, 파일럿 배정 제도, 레벨·계약 기준, 이슈·아웃보딩 기준을 문서화하고, 최근에는 <strong>셀프페이스 온보딩 허브, 강사 승급 아카데미, 인력 네트워킹 행사</strong>를 기획하며 육성과 리텐션 영역으로 업무를 확장하고 있습니다.</p>
+        <p class="lede reveal d2">합류 이후에는 온보딩 체계, 파일럿 배정 제도, 레벨·계약 기준, 이슈·아웃보딩 기준을 문서화하고, 최근에는 <strong>강사 승급 아카데미</strong> 파일럿을 운영해 2027년 예산을 확보하고 정규 과정 전환을 이끌었으며, <strong>상시 온보딩 허브와 인력 네트워킹 행사</strong>를 기획하며 육성과 리텐션 영역으로 업무를 확장하고 있습니다.</p>
       </div>
     </div>
     <div class="grid-4" style="margin-top:48px">
-      <div class="card cap reveal">
+      <div class="card cap sub reveal">
         <div class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.9-4.5 5.5-4.5M15 7l2 2 4-4"/></svg></div>
         <span class="cnum">01</span><h4>Talent Acquisition &amp; Selection</h4>
         <p>인력 수요 분석, 채널 발굴, 서류 평가 기준과 시연 평가 루브릭 설계로 선발의 일관성과 정확도를 높입니다.</p>
       </div>
-      <div class="card cap reveal d1">
+      <div class="card cap sub reveal d1">
         <div class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H4z"/><path d="M4 9h16M8 20h8"/></svg></div>
         <span class="cnum">02</span><h4>Onboarding &amp; Deployment</h4>
         <p>대상별 온보딩 구조와 숙지 검증 체계를 설계하고, 파일럿 배정·현장 운영 기준으로 안정적인 투입을 지원합니다.</p>
       </div>
-      <div class="card cap reveal d2">
+      <div class="card cap sub reveal d2">
         <div class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
         <span class="cnum">03</span><h4>Performance &amp; Quality Governance</h4>
         <p>레벨·승급·재계약 기준과 이슈 등급·면담·아웃보딩 기준을 데이터와 기록에 근거해 설계합니다.</p>
       </div>
-      <div class="card cap reveal d3">
+      <div class="card cap sub reveal d3">
         <div class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19l6-6 4 4 6-8"/><path d="M15 9h5v5"/></svg></div>
         <span class="cnum">04</span><h4>Development &amp; Engagement</h4>
         <p>내부 인력의 강사 전환 육성 과정과 커뮤니티 행사를 기획해 인력 풀의 성장과 소속감을 함께 만듭니다.</p>
@@ -576,8 +628,9 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <section class="sec" id="experience">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">02</span> / Role &amp; Scope <span class="bar"></span></p>
-    <h2 class="sec-title reveal"><span class="en">L&amp;D Manager</span><br><span class="dim" style="font-size:.66em">교육 인력의 수급부터 육성까지 전 주기를 운영하는 역할</span></h2>
-    <div class="role-info reveal">
+    <div class="disp-title reveal" aria-hidden="true">Role <span class="o">&amp; Scope</span></div>
+    <h2 class="sec-title reveal">L&amp;D Manager <span class="dim">· 교육 인력의 수급부터 육성까지 전 주기를 운영하는 역할</span></h2>
+    <div class="role-info glass reveal">
       <div><div class="lab">소속</div><div class="val">팀스파르타 · AX교육팀</div></div>
       <div><div class="lab">역할</div><div class="val">L&amp;D Manager</div></div>
       <div><div class="lab">담당 대상</div><div class="val">강사 · 기술튜터 · 운영 매니저</div></div>
@@ -586,7 +639,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 
     <div class="block reveal" style="margin-top:6px">
       <p class="block-lab">교육 인력 라이프사이클</p>
-      <div class="flow">
+      <div class="flow glass">
         <div class="flow-step active"><div class="marker"><span class="dot"></span><span class="line"></span></div><span class="sn">01</span><h5>수요 분석·소싱</h5><p>인력 풀 분석, 채널 발굴</p></div>
         <div class="flow-step"><div class="marker"><span class="dot"></span><span class="line"></span></div><span class="sn">02</span><h5>선발·평가</h5><p>서류·인터뷰·시연 평가</p></div>
         <div class="flow-step"><div class="marker"><span class="dot"></span><span class="line"></span></div><span class="sn">03</span><h5>계약·합류</h5><p>월간 계약·합류 일정</p></div>
@@ -599,57 +652,58 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
     </div>
 
     <div class="role-list" style="margin-top:30px">
-      <div class="role-item reveal"><span class="rn">01</span><h4>인력 수급 분석 및 채용 운영</h4>
+      <div class="role-item sub reveal"><span class="rn">01</span><h4>인력 수급 분석 및 채용 운영</h4>
         <ul>
           <li>강사 풀·교육 과정 데이터를 분석해 부족 역량과 페르소나별 채용 우선순위 도출</li>
           <li>채용 채널 탐색·비교, 직무별 소싱 메시지 및 공고 템플릿 제작</li>
+          <li>외부 강사 직접 소싱: 개인화 제안 38명 → 회신 25명(66%) → 화상 미팅 11건 → 대면 시연 7명</li>
           <li>강사·보조강사·겸임 3개 트랙과 운영 매니저 트랙의 채용 프로세스 정의</li>
           <li>채용 트래킹 시트 구축 및 전형별 합격·불합격 안내 메일 표준화</li>
         </ul>
       </div>
-      <div class="role-item reveal d1"><span class="rn">02</span><h4>선발 평가 체계 설계</h4>
+      <div class="role-item sub reveal d1"><span class="rn">02</span><h4>선발 평가 체계 설계</h4>
         <ul>
           <li>5개 항목·100점 기준의 서류 평가 기준안 설계 및 개정(v1 → v2)</li>
           <li>대면 시연 평가 루브릭과 인터뷰 운영 가이드 제작, 평가자 간 기준 정렬</li>
           <li>시연 결과를 신규 인력의 시작 레벨 산정 기준과 연결</li>
         </ul>
       </div>
-      <div class="role-item reveal"><span class="rn">03</span><h4>온보딩 체계 구축</h4>
+      <div class="role-item sub reveal"><span class="rn">03</span><h4>온보딩 체계 구축</h4>
         <ul>
           <li>내부·외부 대상별 온보딩 웹 가이드 기획·제작</li>
           <li>월 2회 정례 온보딩 운영 및 계약 기준일과의 연동</li>
           <li>퀴즈 기반 숙지 검증형 셀프페이스 온보딩 허브 기획(진행 중)</li>
         </ul>
       </div>
-      <div class="role-item reveal d1"><span class="rn">04</span><h4>배정 및 현장 운영 지원</h4>
+      <div class="role-item sub reveal d1"><span class="rn">04</span><h4>배정 및 현장 운영 지원</h4>
         <ul>
           <li>운영 매니저 채용·배정 체계 신설 및 신규 인원 온보딩</li>
           <li>고객사 교육 현장 운영 지원 및 현장 운영 가이드 문서화</li>
           <li>특수 과정(해커톤 등) 투입 가능 인력 풀 선별</li>
         </ul>
       </div>
-      <div class="role-item reveal"><span class="rn">05</span><h4>레벨·계약·보상 제도 정비</h4>
+      <div class="role-item sub reveal"><span class="rn">05</span><h4>레벨·계약·보상 제도 정비</h4>
         <ul>
           <li>4단계 레벨별 R&amp;R 및 파일럿 배정 기간 운영안 문서화</li>
           <li>활동 산정 단위 재정의 및 데이터 기반 승급·유지·강등 기준 재설계</li>
           <li>월간 계약·온보딩 운영 타임라인과 정산·경비 안내 체계 정리</li>
         </ul>
       </div>
-      <div class="role-item reveal d1"><span class="rn">06</span><h4>품질 관리 및 아웃보딩</h4>
+      <div class="role-item sub reveal d1"><span class="rn">06</span><h4>품질 관리 및 아웃보딩</h4>
         <ul>
           <li>이슈 유형·등급·카운팅 기준안 설계 및 개정(v1 → v3)</li>
           <li>재계약 검토·아웃보딩 면담 운영과 면담 가이드 제작</li>
           <li>사후 대응형 면담을 정기 사전 점검형으로 전환하는 개선안 제안</li>
         </ul>
       </div>
-      <div class="role-item reveal"><span class="rn">07</span><h4>인력 육성 및 리텐션</h4>
+      <div class="role-item sub reveal"><span class="rn">07</span><h4>인력 육성 및 리텐션</h4>
         <ul>
-          <li>보조강사의 강사 전환을 위한 승급 아카데미 설계 및 파일럿 운영</li>
+          <li>보조강사의 강사 전환을 위한 승급 아카데미 설계·파일럿 운영(신청 23명, 대면 시연 19명), 2027년 정규 과정 전환</li>
           <li>강사 역량 강화 교육 요구 분석</li>
           <li>강사·튜터 대상 네트워킹 데이 기획(피어 어워드, 하이브리드 운영)</li>
         </ul>
       </div>
-      <div class="role-item reveal d1"><span class="rn">08</span><h4>HR 운영 자동화 및 문서화</h4>
+      <div class="role-item sub reveal d1"><span class="rn">08</span><h4>HR 운영 자동화 및 문서화</h4>
         <ul>
           <li>Google Apps Script 기반 리마인드 메일·Slack 온보딩 자동화</li>
           <li>강사 관리 플랫폼 기능 요구사항 정의 및 계약 발송 판정 규칙 설계</li>
@@ -662,7 +716,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       <p class="block-lab">업무 확장 타임라인</p>
     </div>
     <div class="tl">
-      <div class="tl-col reveal"><div class="tm">Aug</div><div class="tt">진단 · 셋업</div>
+      <div class="tl-col sub reveal"><div class="tm">Aug</div><div class="tt">진단 · 셋업</div>
         <ul>
           <li>인력 풀·과정 데이터 분석, 채용 우선순위 도출</li>
           <li>서류 평가 기준안 v1, 채용 트래킹 시트 구축</li>
@@ -670,7 +724,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>L&amp;D 과제·목표 및 운영 프로세스 정의</li>
         </ul>
       </div>
-      <div class="tl-col reveal d1"><div class="tm">Sep</div><div class="tt">제도화 · 자동화</div>
+      <div class="tl-col sub reveal d1"><div class="tm">Sep</div><div class="tt">제도화 · 자동화</div>
         <ul>
           <li>대면 시연 평가 루브릭·인터뷰 가이드 확정</li>
           <li>레벨별 R&amp;R, 활동 산정 기준, 승급·유지·강등 기준 재설계</li>
@@ -679,7 +733,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>리마인드 메일·Slack 온보딩 자동화</li>
         </ul>
       </div>
-      <div class="tl-col reveal d2"><div class="tm">Oct</div><div class="tt">현장 확대 · 육성</div>
+      <div class="tl-col sub reveal d2"><div class="tm">Oct</div><div class="tt">현장 확대 · 육성</div>
         <ul>
           <li>계약 방식 전환 안내, 정기 면담 체계 제안</li>
           <li>고객사 교육 현장 운영 및 과정 운영 지원</li>
@@ -688,33 +742,44 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>계약 발송 판정 규칙·외부 소싱 기준 설계</li>
         </ul>
       </div>
+      <div class="tl-col sub reveal d3"><div class="tm">Nov</div><div class="tt">성과화 · 정규화</div>
+        <ul>
+          <li>승급 아카데미 파일럿 운영(신청 23명·대면 시연 19명)</li>
+          <li>교안·영상·시연 피드백 기준과 개인별 피드백 프로파일 제작</li>
+          <li>2027년 예산 확보, 정규 아카데미 운영안 보완</li>
+          <li>채용·아카데미 트래킹을 Apps Script 웹앱으로 재설계</li>
+          <li>외부 강사 직접 소싱 38명 제안, 회신율 66%</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 03 CASE STUDIES OVERVIEW ============ -->
-<section class="sec sec-alt" id="cases">
+<!-- ============ 03 CASE STUDIES ============ -->
+<section class="sec" id="cases">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03</span> / Case Studies <span class="bar"></span></p>
-    <h2 class="sec-title reveal">HRD 라이프사이클을 기준으로<br><span class="k-red">여덟 가지 운영 사례</span>를 정리했습니다.</h2>
-    <div class="case-prev" style="margin-top:36px">
-      <a class="pcard reveal" href="#case-01"><span class="pnum">01</span><span class="ptag">Talent Acquisition</span><h4>데이터 기반 수급 분석과 채용 트래킹 시스템 구축</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d1" href="#case-02"><span class="pnum">02</span><span class="ptag">Selection &amp; Assessment</span><h4>서류·시연 평가 기준을 표준화한 선발 체계 설계</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d2" href="#case-03"><span class="pnum">03</span><span class="ptag">Onboarding</span><h4>대상별 가이드에서 숙지 검증형 상시 온보딩까지</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d3" href="#case-04"><span class="pnum">04</span><span class="ptag">Staffing &amp; Deployment</span><h4>운영 매니저 채용·배정과 고객사 교육 현장 운영</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal" href="#case-05"><span class="pnum">05</span><span class="ptag">Level &amp; Rewards</span><h4>활동 데이터 기반 레벨·승급·계약 제도 재설계</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d1" href="#case-06"><span class="pnum">06</span><span class="ptag">Quality &amp; Offboarding</span><h4>이슈 등급·면담·아웃보딩 기준의 체계화</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d2" href="#case-07"><span class="pnum">07</span><span class="ptag">Talent Development</span><span class="new">NEW</span><h4>보조강사의 강사 전환을 위한 승급 아카데미 설계</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
-      <a class="pcard reveal d3" href="#case-08"><span class="pnum">08</span><span class="ptag">Engagement &amp; Retention</span><span class="new">NEW</span><h4>외부 인력 풀의 소속감을 높이는 네트워킹 데이 기획</h4><span class="go">사례 보기 <span class="a">→</span></span></a>
+    <p class="eyebrow reveal"><span class="num">03</span> / Selected Cases <span class="bar"></span></p>
+    <div class="disp-title reveal" aria-hidden="true">Eight cases, <span class="o">one lifecycle</span></div>
+    <h2 class="sec-title reveal">HRD 라이프사이클을 기준으로 <span class="hl">여덟 가지 운영 사례</span>를 정리했습니다.</h2>
+    <div class="case-grid">
+      <a class="case-card sub reveal" href="#case-01"><span class="cn">01</span><div><span class="cc mono">Talent Acquisition</span><h4>데이터로 인력 수요를 진단하고 채용 퍼널을 추적 가능한 시스템으로</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal d1" href="#case-02"><span class="cn">02</span><div><span class="cc mono">Selection</span><h4>서류·시연 평가 기준을 표준화한 선발 체계</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal" href="#case-03"><span class="cn">03</span><div><span class="cc mono">Onboarding</span><h4>대상별 가이드에서 숙지 검증형 상시 온보딩까지</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal d1" href="#case-04"><span class="cn">04</span><div><span class="cc mono">Staffing &amp; Deployment</span><h4>운영 매니저 채용·배정과 고객사 교육 현장 운영</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal" href="#case-05"><span class="cn">05</span><div><span class="cc mono">Level &amp; Rewards</span><h4>활동 데이터 기반 레벨·승급·계약 제도 재설계</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal d1" href="#case-06"><span class="cn">06</span><div><span class="cc mono">Quality &amp; Offboarding</span><h4>이슈 등급·면담·아웃보딩 기준의 체계화</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal" href="#case-07"><span class="cn">07</span><div><span class="cc mono">Development <span class="newb">NEW</span></span><h4>보조강사의 강사 전환 승급 아카데미, 파일럿에서 2027 정규 과정으로</h4></div><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="case-card sub reveal d1" href="#case-08"><span class="cn">08</span><div><span class="cc mono">Engagement <span class="newb">NEW</span></span><h4>외부 인력 풀의 소속감을 높이는 네트워킹 데이 기획</h4></div><span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
 <!-- ============ CASE 01 ============ -->
-<section class="sec" id="case-01">
+<section class="sec case" id="case-01">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.1</span> / Case Study 01 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">인력 수요를 데이터로 진단하고<br><span class="k-red">채용 퍼널을 추적 가능한 시스템</span>으로 구축</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">01</span><span class="lbl mono">Case 01 — Talent Acquisition</span></div>
+    <h2 class="sec-title reveal">인력 수요를 데이터로 진단하고<br><span class="hl">채용 퍼널을 추적 가능한 시스템</span>으로 구축</h2>
     <div class="case-head reveal"><span class="tag">Workforce Planning</span><span class="tag">Sourcing</span><span class="tag">Applicant Tracking</span><span class="tag">Recruiting Automation</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>채용 정보가 여러 시트에 흩어져 있어 지원자가 어느 단계에 있는지, 어떤 채널이 실제 합격으로 이어지는지 파악하기 어려웠습니다. 또한 인력 풀에 어떤 역량이 부족한지에 대한 근거 없이 채용이 진행되고 있었습니다.</p>
@@ -723,11 +788,12 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       <div class="block reveal" style="margin-top:0"><p class="block-lab">나의 역할</p>
         <ul class="steps">
           <li><span class="sc">01</span>강사 풀·교육 과정·고객 구성 데이터를 대시보드로 분석해 부족 역량(대상·주제·툴)을 진단하고 페르소나별 채용 우선순위(P0–P2) 도출</li>
-          <li><span class="sc">02</span>단일 원본 시트에서 전형별 뷰가 자동 분류되는 채용 트래킹 시스템 구축(Google Sheets + Apps Script, 4차 개정)</li>
+          <li><span class="sc">02</span>단일 원본 시트에서 전형별 뷰가 자동 분류되는 채용 트래킹 시스템을 구축하고, 메일·캘린더 연동과 KPI 대시보드를 갖춘 Apps Script 웹앱으로 재설계</li>
           <li><span class="sc">03</span>퍼널·전환율·월별 추이·채널별 성과를 보는 KPI 대시보드와 중복·미분류·무응답 자동 점검 기능 설계</li>
-          <li><span class="sc">04</span>채용 채널 비교 분석, 대상별 소싱 메시지 5종, 임원 교육 강사 풀(3단계 등급) 모집 운영안 작성</li>
-          <li><span class="sc">05</span>공개 데이터 기반 외부 인재 소싱 기준(적합도 5축 점수, 등급화)과 개인정보·컴플라이언스 체크리스트 설계</li>
-          <li><span class="sc">06</span>3개 직군의 전형별 합격·불합격 안내 메일 표준화</li>
+          <li><span class="sc">04</span>채용 채널 비교 분석, 대상별 소싱 메시지 5종, 임원 교육 강사 풀(3단계 등급) 모집 운영안 작성, 공고 5개를 게시·편집하는 채용 랜딩 웹폼 구축</li>
+          <li><span class="sc">05</span>강의 플랫폼·유튜브에서 후보를 찾아 페르소나 4유형으로 분류하고 개인화 제안 38명 → 회신 25명(66%) → 화상 미팅 11건 → 대면 시연 7명으로 전환(최소 목표 10명 대비 3배 이상 컨택)</li>
+          <li><span class="sc">06</span>공개 데이터 기반 외부 인재 소싱 기준(적합도 5축 점수, 등급화)과 개인정보·컴플라이언스 체크리스트 설계</li>
+          <li><span class="sc">07</span>3개 직군의 전형별 합격·불합격 안내 메일 표준화</li>
         </ul>
       </div>
       <div>
@@ -736,7 +802,8 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
             <div class="out-row"><span class="nm"><span class="od"></span>인력 풀·과정 분석 대시보드</span><span class="status internal">Internal</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>채용 트래킹 시스템 및 운영 가이드</span><span class="status internal">Internal</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>채용 채널 비교 분석서</span><span class="status internal">Internal</span></div>
-            <div class="out-row"><span class="nm"><span class="od"></span>외부 인재 소싱 기준안</span><span class="status live">In Progress</span></div>
+            <div class="out-row"><span class="nm"><span class="od"></span>외부 인재 소싱 기준안·제안 메시지 템플릿</span><span class="status internal">Internal</span></div>
+            <div class="out-row"><span class="nm"><span class="od"></span>채용 트래킹 웹앱(Apps Script)</span><span class="status live">고도화 중</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>전형별 안내 메일 템플릿</span><span class="status internal">Internal</span></div>
           </div>
         </div>
@@ -745,21 +812,25 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
         </div>
       </div>
     </div>
-    <div class="metrics reveal">
+    <div class="block reveal"><p class="block-lab">핵심 지표</p>
+      <div class="metrics">
       <div class="metric"><b>130건+</b><span>지원 서류 검토</span></div>
       <div class="metric"><b>4개</b><span>채용 트랙 운영</span></div>
-      <div class="metric"><b>v4</b><span>트래킹 시스템 개정</span></div>
-      <div class="metric"><b>10개+</b><span>채용 채널 탐색·비교</span></div>
+      <div class="metric"><b>66%</b><span>외부 강사 소싱 회신율</span></div>
+      <div class="metric"><b>7명</b><span>소싱 → 대면 시연 전환</span></div>
+      </div>
     </div>
     <p class="privacy reveal"><span class="lk" aria-hidden="true">🔒</span>후보자 정보, 채널별 실적 수치, 고객사 정보, 내부 시트 링크는 공개하지 않습니다.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ CASE 02 ============ -->
-<section class="sec sec-alt" id="case-02">
+<section class="sec case" id="case-02">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.2</span> / Case Study 02 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">평가자마다 달랐던 판단을<br><span class="k-red">표준화된 선발 평가 체계</span>로 정렬</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">02</span><span class="lbl mono">Case 02 — Selection &amp; Assessment</span></div>
+    <h2 class="sec-title reveal">평가자마다 달랐던 판단을<br><span class="hl">표준화된 선발 평가 체계</span>로 정렬</h2>
     <div class="case-head reveal"><span class="tag">Selection Criteria</span><span class="tag">Assessment Rubric</span><span class="tag">Interview Design</span><span class="tag">Calibration</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>서류 심사와 시연 평가가 평가자의 인상에 의존해 결과가 일관되지 않았고, 시연 결과와 이후 레벨·처우 산정이 연결되어 있지 않았습니다. 같은 지원자를 누가 보더라도 비슷한 결론에 도달하는 기준이 필요했습니다.</p>
@@ -789,19 +860,23 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
         </div>
       </div>
     </div>
-    <div class="metrics reveal">
+    <div class="block reveal"><p class="block-lab">핵심 지표</p>
+      <div class="metrics">
       <div class="metric"><b>100점</b><span>서류·시연 평가 척도</span></div>
       <div class="metric"><b>12문항</b><span>시연 평가 루브릭</span></div>
       <div class="metric"><b>2인</b><span>독립 채점 · 캘리브레이션</span></div>
+      </div>
+    </div>
     </div>
   </div>
 </section>
 
 <!-- ============ CASE 03 ============ -->
-<section class="sec" id="case-03">
+<section class="sec case" id="case-03">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.3</span> / Case Study 03 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">대상별 온보딩 가이드에서<br><span class="k-red">숙지를 검증하는 상시 온보딩</span>으로</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">03</span><span class="lbl mono">Case 03 — Onboarding</span></div>
+    <h2 class="sec-title reveal">대상별 온보딩 가이드에서<br><span class="hl">숙지를 검증하는 상시 온보딩</span>으로</h2>
     <div class="case-head reveal"><span class="tag">Onboarding Design</span><span class="tag">Instructor Experience</span><span class="tag">Self-paced Learning</span><span class="tag live">In Progress</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>온보딩 안내가 Slack 공지와 구두 안내로 분산되어 반복 문의와 확인 누락이 발생했습니다. 정례 온보딩을 도입한 이후에도 일정이 맞지 않으면 계약과 배정이 늦어지고, 회차마다 전달 품질이 달랐으며, 실제로 내용을 숙지했는지 확인할 방법이 없었습니다.</p>
@@ -830,21 +905,25 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
         </div>
       </div>
     </div>
-    <div class="metrics reveal">
+    <div class="block reveal"><p class="block-lab">핵심 지표</p>
+      <div class="metrics">
       <div class="metric"><b>2종</b><span>대상별 웹 가이드</span></div>
       <div class="metric"><b>월 2회</b><span>정례 온보딩</span></div>
       <div class="metric"><b>42문항</b><span>숙지 검증 퀴즈 설계</span></div>
       <div class="metric"><b>3영업일</b><span>합류→배정 가능 목표</span></div>
+      </div>
     </div>
     <p class="privacy reveal"><span class="lk" aria-hidden="true">🔒</span>온보딩 가이드에는 내부 운영 정보가 포함되어 있어 공개 링크를 제공하지 않습니다. 비식별화한 화면 구성은 요청 시 공유합니다.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ CASE 04 ============ -->
-<section class="sec sec-alt" id="case-04">
+<section class="sec case" id="case-04">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.4</span> / Case Study 04 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">운영 매니저 채용·배정부터<br><span class="k-red">고객사 교육 현장 운영</span>까지</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">04</span><span class="lbl mono">Case 04 — Staffing &amp; Deployment</span></div>
+    <h2 class="sec-title reveal">운영 매니저 채용·배정부터<br><span class="hl">고객사 교육 현장 운영</span>까지</h2>
     <div class="case-head reveal"><span class="tag">Operations Staffing</span><span class="tag">Allocation</span><span class="tag">Field Operations</span><span class="tag">Program Support</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>대규모 교육이 늘어나면서 현장을 지원할 운영 매니저를 교육 일정에 맞춰 확보·배정해야 했지만, 해당 직무의 채용 체계와 현장 운영 기준이 정리되어 있지 않았습니다. 특수 과정에 투입할 인력을 빠르게 찾는 기준도 필요했습니다.</p>
@@ -875,14 +954,16 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       </div>
     </div>
     <p class="privacy reveal"><span class="lk" aria-hidden="true">🔒</span>고객사명, 교육 장소, 참여 인원 명단과 과정 세부 정보는 공개하지 않습니다.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ CASE 05 ============ -->
-<section class="sec" id="case-05">
+<section class="sec case" id="case-05">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.5</span> / Case Study 05 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">활동 데이터로 근거를 만든<br><span class="k-red">레벨·승급·계약 제도 재설계</span></h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">05</span><span class="lbl mono">Case 05 — Level &amp; Rewards</span></div>
+    <h2 class="sec-title reveal">활동 데이터로 근거를 만든<br><span class="hl">레벨·승급·계약 제도 재설계</span></h2>
     <div class="case-head reveal"><span class="tag">Level Framework</span><span class="tag">Performance Criteria</span><span class="tag">Contract Policy</span><span class="tag">Data Analysis</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>레벨과 처우 기준이 명확하게 안내되지 않아 오해가 생겼고, 활동 횟수를 세는 기준이 모호했습니다. 기존 규칙에는 승급 직후 유지 기준에 걸려 다시 강등되는 구조적 결함도 있었습니다.</p>
@@ -913,14 +994,16 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       </div>
     </div>
     <p class="privacy reveal"><span class="lk" aria-hidden="true">🔒</span>레벨별 처우, 계약 조건, 개인별 활동 데이터와 기준 수치는 공개하지 않습니다.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ CASE 06 ============ -->
-<section class="sec sec-alt" id="case-06">
+<section class="sec case" id="case-06">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.6</span> / Case Study 06 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">운영 이슈가 기준 없이 남지 않도록<br><span class="k-red">품질·면담·아웃보딩 흐름</span>을 체계화</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">06</span><span class="lbl mono">Case 06 — Quality &amp; Offboarding</span></div>
+    <h2 class="sec-title reveal">운영 이슈가 기준 없이 남지 않도록<br><span class="hl">품질·면담·아웃보딩 흐름</span>을 체계화</h2>
     <div class="case-head reveal"><span class="tag">Quality Governance</span><span class="tag">Issue Management</span><span class="tag">Feedback Interview</span><span class="tag">Offboarding</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>현장 이슈와 비추천 평가가 개인의 기억이나 구두 전달에 의존해 같은 상황에서도 대응이 달랐습니다. 면담 역시 이슈가 생긴 뒤에야 조율되는 사후 대응 구조였습니다.</p>
@@ -952,15 +1035,17 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       </div>
     </div>
     <p class="privacy reveal"><span class="lk" aria-hidden="true">🔒</span>면담 대상자, 개별 이슈 내용, 평가 결과는 공개하지 않습니다.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ CASE 07 ============ -->
-<section class="sec" id="case-07">
+<section class="sec case" id="case-07">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.7</span> / Case Study 07 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">내부 인력을 강사로 키우는<br><span class="k-red">강사 승급 아카데미</span> 설계·파일럿</h2>
-    <div class="case-head reveal"><span class="tag">Talent Development</span><span class="tag">Program Design</span><span class="tag">Internal Mobility</span><span class="tag live">Pilot · In Progress</span></div>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">07</span><span class="lbl mono">Case 07 — Talent Development<span class="newb">NEW</span></span></div>
+    <h2 class="sec-title reveal">내부 인력을 강사로 키우는<br><span class="hl">강사 승급 아카데미</span> 파일럿에서 정규 과정으로</h2>
+    <div class="case-head reveal"><span class="tag">Talent Development</span><span class="tag">Program Design</span><span class="tag">Internal Mobility</span><span class="tag live">Pilot 완료 · 2027 정규화</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>강사 풀은 부족한데 현장 경험을 쌓은 기술튜터가 강사로 전환되는 비율은 낮았습니다. 외부 채용만으로는 한계가 있어, 내부 인력이 검증된 경로를 통해 강사로 성장하는 육성 파이프라인이 필요했습니다.</p>
     </div>
@@ -972,13 +1057,19 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li><span class="sc">03</span>교안 설계 기준 수립: 이론·실습 3:7, 세션당 업무 산출물 1개, 막힘 대응 가이드 포함, 기존 교안과의 차별화 요건</li>
           <li><span class="sc">04</span>신청 폼·트래킹 시트 구축(자격 판정·중복 접수 자동 표시, 단계 자동 전환, 전환율·이탈 단계 대시보드)</li>
           <li><span class="sc">05</span>초기 지원율이 낮자 신청 자격 요건을 조정해 정정 공지하고 데이터 처리 로직 이전</li>
-          <li><span class="sc">06</span>비개발·개발 직군 강사의 강점·약점 비교로 역량 강화 교육 모듈 요구 분석</li>
+          <li><span class="sc">06</span>메인 리드로 26년 4분기 파일럿 운영: 신청 23명, 대면 시연 19명</li>
+          <li><span class="sc">07</span>교안·영상·대면 시연 피드백 기준 3종을 세우고, 지원자별 3페이지 피드백 프로파일(PDF)로 결과를 성장 자료로 전달</li>
+          <li><span class="sc">08</span>신청·과제·검수 현황을 한 화면에서 보는 아카데미 트래킹 웹앱(Apps Script)을 설계하고 외부 평가자 검수 입력 지원</li>
+          <li><span class="sc">09</span>파일럿 결과로 2027년 예산을 확보해 분기 단위 정규 과정 전환, 비용·운영안 보완</li>
+          <li><span class="sc">10</span>비개발·개발 직군 강사의 강점·약점 비교로 역량 강화 교육 모듈 요구 분석</li>
         </ul>
       </div>
       <div>
         <div class="block reveal" style="margin-top:0"><p class="block-lab">관련 산출물</p>
           <div class="out-list">
-            <div class="out-row"><span class="nm"><span class="od"></span>강사 육성 프로세스 운영안</span><span class="status live">In Progress</span></div>
+            <div class="out-row"><span class="nm"><span class="od"></span>강사 육성 프로세스 운영안(정규화)</span><span class="status internal">Internal</span></div>
+            <div class="out-row"><span class="nm"><span class="od"></span>지원자별 피드백 프로파일(PDF)</span><span class="status internal">Internal</span></div>
+            <div class="out-row"><span class="nm"><span class="od"></span>아카데미 트래킹 웹앱</span><span class="status live">운영 중</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>과제 수행 가이드(교안 설계 기준)</span><span class="status internal">Internal</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>신청·트래킹 시트 운영 가이드</span><span class="status internal">Internal</span></div>
             <div class="out-row"><span class="nm"><span class="od"></span>강사 역량 강화 교육 요구 분석</span><span class="status live">In Progress</span></div>
@@ -989,19 +1080,24 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
         </div>
       </div>
     </div>
-    <div class="metrics reveal">
-      <div class="metric"><b>4단계</b><span>정규 과제 설계</span></div>
-      <div class="metric"><b>3:7</b><span>이론·실습 교안 기준</span></div>
-      <div class="metric"><b>분기</b><span>정규 운영 주기</span></div>
+    <div class="block reveal"><p class="block-lab">핵심 지표</p>
+      <div class="metrics">
+      <div class="metric"><b>23명</b><span>파일럿 신청</span></div>
+      <div class="metric"><b>19명</b><span>대면 시연 운영</span></div>
+      <div class="metric"><b>3종</b><span>피드백 기준·개인 프로파일</span></div>
+      <div class="metric"><b>2027</b><span>예산 확보 · 정규 과정 전환</span></div>
+      </div>
+    </div>
     </div>
   </div>
 </section>
 
 <!-- ============ CASE 08 ============ -->
-<section class="sec sec-alt" id="case-08">
+<section class="sec case" id="case-08">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="num">03.8</span> / Case Study 08 <span class="bar"></span></p>
-    <h2 class="sec-title reveal">흩어진 외부 인력 풀에<br><span class="k-red">소속감을 만드는 네트워킹 데이</span> 기획</h2>
+    <div class="case-panel glass">
+    <div class="case-no reveal"><span class="big">08</span><span class="lbl mono">Case 08 — Engagement &amp; Retention<span class="newb">NEW</span></span></div>
+    <h2 class="sec-title reveal">흩어진 외부 인력 풀에<br><span class="hl">소속감을 만드는 네트워킹 데이</span> 기획</h2>
     <div class="case-head reveal"><span class="tag">Engagement</span><span class="tag">Retention</span><span class="tag">Recognition</span><span class="tag">Event Planning</span><span class="tag live">In Progress</span></div>
     <div class="block reveal"><p class="block-lab">문제 정의</p>
       <p>프리랜서 형태의 강사·튜터는 현장별로 흩어져 일하기 때문에 조직과의 연결감이 약하고, 바뀌는 제도와 플랫폼을 전달할 공식 접점도 부족했습니다. 리텐션과 제도 안내를 함께 해결할 오프라인 접점이 필요했습니다.</p>
@@ -1010,7 +1106,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
       <div class="block reveal" style="margin-top:0"><p class="block-lab">나의 역할</p>
         <ul class="steps">
           <li><span class="sc">01</span>연말 네트워킹 행사의 목적·대상·규모·하이브리드 운영 방식과 최소 운영 인원 기준 설계</li>
-          <li><span class="sc">02</span>역할별 분기 처리된 동료 추천 투표 폼과 8개 부문 피어 어워드 설계</li>
+          <li><span class="sc">02</span>역할별 분기 처리된 동료 추천 투표 폼과 8개 부문 피어 어워드 설계, 사전 추천 투표 32명 참여</li>
           <li><span class="sc">03</span>아젠다·타임라인·예산안·공지 초안 작성, 견적 비교와 발주 시점 계획</li>
           <li><span class="sc">04</span>온보딩 개편 안내와 연계한 프로그램 구성, HTML 운영 허브 초안 제작</li>
         </ul>
@@ -1028,6 +1124,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
         </div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
@@ -1035,48 +1132,44 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <section class="sec" id="system">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">04</span> / Operating System <span class="bar"></span></p>
+    <div class="disp-title reveal" aria-hidden="true">Operating <span class="o">System</span></div>
     <div class="two-col" style="margin-bottom:40px">
-      <div><h2 class="sec-title reveal">업무가 개인의 기억에 남지 않도록<br><span class="k-red">운영의 맥락을 문서로</span> 남깁니다.</h2></div>
+      <div><h2 class="sec-title reveal">업무가 개인의 기억에 남지 않도록<br><span class="hl">운영의 맥락을 문서로</span> 남깁니다.</h2></div>
       <div>
         <p class="lede reveal">L&amp;D 운영에서는 채용, 합류, 배정, 계약, 이슈 대응, 육성이 동시에 움직입니다.</p>
         <p class="lede reveal d1">저는 Notion과 Google Workspace로 업무 상태·담당 역할·후속 액션·기준 문서를 연결하고, 결정 사항이 버전 관리된 문서와 시스템 요구사항으로 이어지는 <strong>구조</strong>를 만들고 있습니다.</p>
       </div>
     </div>
     <div class="os-grid">
-      <div class="os reveal"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="3"/><path d="M3 19c0-2.8 2.2-4.5 5-4.5M15 8h6M15 12h6M15 16h4"/></svg></div><h4>R&amp;R &amp; Job Design</h4><p>파트 R&amp;R, 레벨별 역할 분담, 신규 직무 JD를 정의해 협업 과정의 역할과 책임을 명확히 합니다.</p></div>
-      <div class="os reveal d1"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg></div><h4>Applicant Tracking</h4><p>지원자별 진행 단계와 후속 안내를 자동 분류·점검해 연락·초대·합류 절차의 누락을 막습니다.</p></div>
-      <div class="os hot reveal d2"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H4z"/><path d="M4 9h16M8 20h8M8 12l2 2 4-4"/></svg></div><h4>Policy Versioning</h4><p>평가·배정·아웃보딩 기준을 버전으로 관리하고, 회의 결정 사항이 문서와 공지에 반영되었는지 추적합니다.</p></div>
-      <div class="os reveal"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v12H8l-4 3z"/><path d="M8 10h8M8 13h5"/></svg></div><h4>Meeting Notes &amp; Action Items</h4><p>결정·검토 중·미결·액션 구조로 회의록을 남겨 논의가 실제 업무로 이어지도록 관리합니다.</p></div>
-      <div class="os reveal d1"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9h16M8 3v4M16 3v4M8 13l2 2 4-4"/></svg></div><h4>Weekly &amp; Project Tracker</h4><p>주간·일간 업무와 프로젝트(온보딩, 육성, 행사)를 하나의 트래커에서 일정과 함께 관리합니다.</p></div>
-      <div class="os reveal d2"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 4v6l4 2"/><circle cx="12" cy="12" r="8"/></svg></div><h4>Issue &amp; Improvement Board</h4><p>운영 중 발견한 문제를 검토·보류·반영 상태로 관리하고, 플랫폼 기능 요구사항으로 연결합니다.</p></div>
+      <div class="os sub reveal"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="3"/><path d="M3 19c0-2.8 2.2-4.5 5-4.5M15 8h6M15 12h6M15 16h4"/></svg></div><h4>R&amp;R &amp; Job Design</h4><p>파트 R&amp;R, 레벨별 역할 분담, 신규 직무 JD를 정의해 협업 과정의 역할과 책임을 명확히 합니다.</p></div>
+      <div class="os sub reveal d1"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg></div><h4>Applicant Tracking</h4><p>지원자별 진행 단계와 후속 안내를 자동 분류·점검해 연락·초대·합류 절차의 누락을 막습니다.</p></div>
+      <div class="os sub hot reveal d2"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H4z"/><path d="M4 9h16M8 20h8M8 12l2 2 4-4"/></svg></div><h4>Policy Versioning</h4><p>평가·배정·아웃보딩 기준을 버전으로 관리하고, 회의 결정 사항이 문서와 공지에 반영되었는지 추적합니다.</p></div>
+      <div class="os sub reveal"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v12H8l-4 3z"/><path d="M8 10h8M8 13h5"/></svg></div><h4>Meeting Notes &amp; Action Items</h4><p>결정·검토 중·미결·액션 구조로 회의록을 남겨 논의가 실제 업무로 이어지도록 관리합니다.</p></div>
+      <div class="os sub reveal d1"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9h16M8 3v4M16 3v4M8 13l2 2 4-4"/></svg></div><h4>Weekly &amp; Project Tracker</h4><p>주간·일간 업무와 프로젝트(온보딩, 육성, 행사)를 하나의 트래커에서 일정과 함께 관리합니다.</p></div>
+      <div class="os sub reveal d2"><div class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 4v6l4 2"/><circle cx="12" cy="12" r="8"/></svg></div><h4>Issue &amp; Improvement Board</h4><p>운영 중 발견한 문제를 검토·보류·반영 상태로 관리하고, 플랫폼 기능 요구사항으로 연결합니다.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ============ DIFFERENTIATOR ============ -->
 <section class="diff" id="differentiator">
-  <div class="diff-glow" aria-hidden="true">
-    <div class="bloom"></div>
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="198" stroke="#2E2D2B" stroke-width="1" stroke-dasharray="1.5 8"/>
-      <circle cx="200" cy="200" r="150" stroke="#353535" stroke-width="1"/>
-      <path d="M200 50 A150 150 0 0 1 350 200" stroke="#7c2d2d" stroke-width="1.3"/>
-      <circle cx="200" cy="50" r="3.5" fill="#B83D3D"/>
-      <circle cx="350" cy="200" r="2.5" fill="#747474"/>
-    </svg>
-  </div>
   <div class="wrap">
-    <p class="eyebrow reveal" style="color:var(--red-dim)"><span class="num" style="color:var(--red)">✦</span> Differentiator</p>
-    <h2 class="reveal">운영 업무를 실행하는 동시에,<br><span class="en">직접 도구로 만듭니다.</span></h2>
+    <div class="diff-band glass">
+    <p class="eyebrow reveal"><span class="num">✦</span> Differentiator <span class="bar"></span></p>
+    <h2 class="reveal">운영 업무를 실행하는 동시에,<br><span class="hl">직접 도구로 만듭니다.</span></h2>
     <p class="reveal d1">반복되는 운영 문제를 발견하면 문서로 정리하는 데서 멈추지 않고, 웹페이지·스크립트·봇처럼 <strong>실제로 작동하는 도구</strong>로 만들어 해결합니다.</p>
     <p class="reveal d2">HTML/CSS/JavaScript와 Google Apps Script, AI 도구를 활용해 사용자(강사·기술튜터) 관점의 정보 구조와 운영자 관점의 자동화를 함께 설계합니다.</p>
     <div class="auto-list">
-      <div class="auto reveal"><span class="at">Automation · 운영 중</span><h5>교안 제출 리마인드 자동화</h5><p>시연 일정을 매일 조회해 대상자에게 마감 안내 메일을 자동 발송하고, 발송 누락을 월간 점검합니다.</p></div>
-      <div class="auto reveal d1"><span class="at">Automation · 운영 중</span><h5>합류자 Slack 온보딩 봇</h5><p>최종 합격자를 채널에 자동 초대하고 안내 메시지를 보낸 뒤 처리 로그를 시트에 기록합니다.</p></div>
-      <div class="auto reveal d2"><span class="at">System · 운영 중</span><h5>채용 트래킹 시스템</h5><p>원본 시트 하나로 전형별 뷰 자동 분류, KPI 대시보드, 무응답·중복 자동 점검을 제공합니다.</p></div>
-      <div class="auto reveal"><span class="at">Web · 제작</span><h5>대상별 온보딩 웹 가이드</h5><p>내부·외부 인력이 현장 투입 전 필요한 정보를 스스로 확인할 수 있는 안내 페이지를 제작했습니다.</p></div>
-      <div class="auto reveal d1"><span class="at">AI · 운영 중</span><h5>안내 메일 초안 AI 스킬</h5><p>상황만 입력하면 표준 양식의 채용 안내 메일 초안이 생성되도록 AI 작업 흐름을 구성했습니다.</p></div>
-      <div class="auto reveal d2"><span class="at">Design · 검토 중</span><h5>계약 발송 자동 판정 규칙</h5><p>상태·사유 코드·우선순위·수동 예외를 갖춘 규칙 체계로 계약 발송 대상을 판정하도록 설계했습니다.</p></div>
+      <div class="auto sub reveal"><span class="at">Automation · 운영 중</span><h5>교안 제출 리마인드 자동화</h5><p>시연 일정을 매일 조회해 대상자에게 마감 안내 메일을 자동 발송하고, 발송 누락을 월간 점검합니다.</p></div>
+      <div class="auto sub reveal d1"><span class="at">Automation · 운영 중</span><h5>합류자 Slack 온보딩 봇</h5><p>최종 합격자를 채널에 자동 초대하고 안내 메시지를 보낸 뒤 처리 로그를 시트에 기록합니다.</p></div>
+      <div class="auto sub reveal d2"><span class="at">System · 운영 중</span><h5>채용 트래킹 시스템</h5><p>원본 시트 하나로 전형별 뷰 자동 분류, KPI 대시보드, 무응답·중복 자동 점검을 제공합니다.</p></div>
+      <div class="auto sub reveal"><span class="at">Web · 운영 중</span><h5>채용 랜딩 웹폼</h5><p>공고 5개를 한 페이지에서 게시·편집하고, 지원 데이터가 트래킹 시스템으로 바로 들어가도록 연결했습니다.</p></div>
+      <div class="auto sub reveal d1"><span class="at">Web · 운영 중</span><h5>아카데미 트래킹 웹앱</h5><p>신청·과제·검수 현황을 한 화면에서 보고, 외부 평가자가 검수 결과를 직접 입력하도록 설계했습니다.</p></div>
+      <div class="auto sub reveal d2"><span class="at">Report · 운영 중</span><h5>지원자 피드백 프로파일</h5><p>교안·영상·대면 시연 평가를 지원자별 3페이지 PDF로 출력해 결과를 성장 자료로 돌려줍니다.</p></div>
+      <div class="auto sub reveal"><span class="at">Web · 제작</span><h5>대상별 온보딩 웹 가이드</h5><p>내부·외부 인력이 현장 투입 전 필요한 정보를 스스로 확인할 수 있는 안내 페이지를 제작했습니다.</p></div>
+      <div class="auto sub reveal d1"><span class="at">AI · 운영 중</span><h5>안내 메일 초안 AI 스킬</h5><p>상황만 입력하면 표준 양식의 채용 안내 메일 초안이 생성되도록 AI 작업 흐름을 구성했습니다.</p></div>
+      <div class="auto sub reveal d2"><span class="at">Design · 설계 완료</span><h5>계약 발송 자동 판정 규칙</h5><p>상태 5종·11단계 우선순위·수동 예외를 갖춘 규칙 체계로 계약 발송 대상을 판정하도록 설계했습니다.</p></div>
+    </div>
     </div>
   </div>
 </section>
@@ -1085,27 +1178,28 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <section class="sec" id="skills">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">05</span> / Skills &amp; Capabilities <span class="bar"></span></p>
-    <h2 class="sec-title reveal">운영의 흐름을 이해하고,<br><span class="k-red">실행 가능한 기준과 구조</span>로 정리합니다.</h2>
+    <div class="disp-title reveal" aria-hidden="true">Skills <span class="o">&amp; Tools</span></div>
+    <h2 class="sec-title reveal">운영의 흐름을 이해하고,<br><span class="hl">실행 가능한 기준과 구조</span>로 정리합니다.</h2>
 
     <div class="skill-list" style="margin-top:36px">
-      <div class="skill reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.5-4.5 6-4.5M15 7l2 2 4-4"/></svg></div><div><span class="sn">01</span><h4>Talent Acquisition &amp; Selection</h4><p>인력 수요 분석 · 채용 채널 탐색·비교 · 소싱 메시지 설계 · 서류 평가 기준 설계 · 시연 평가 루브릭 · 인터뷰 운영 · 평가자 캘리브레이션</p></div></div>
-      <div class="skill reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H4z"/><path d="M8 20h8M8 12l2 2 4-4"/></svg></div><div><span class="sn">02</span><h4>Onboarding &amp; Deployment</h4><p>대상별 온보딩 정보 구조 설계 · 숙지 검증형 온보딩 기획 · 정례 온보딩 운영 · 파일럿 배정 · 운영 매니저 배정 · 현장 운영 지원</p></div></div>
-      <div class="skill reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5M4 19h16M8 16v-3M12 16V9M16 16v-5"/></svg></div><div><span class="sn">03</span><h4>Performance &amp; Rewards Framework</h4><p>레벨 체계·R&amp;R 정의 · 활동 산정 기준 · 백분위 기반 승급·유지·강등 기준 설계 · 계약·온보딩 운영 타임라인</p></div></div>
-      <div class="skill reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div><div><span class="sn">04</span><h4>Quality &amp; Employee Relations</h4><p>이슈 유형·등급 기준 · 단계별 에스컬레이션 · 피드백·재계약·아웃보딩 면담 운영 · 정기 면담 체계 설계</p></div></div>
-      <div class="skill reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19l6-6 4 4 6-8"/><path d="M15 9h5v5"/></svg></div><div><span class="sn">05</span><h4>Talent Development &amp; Engagement</h4><p>육성 프로그램 설계 · 교육 요구 분석 · 과제·교안 기준 수립 · 파일럿 운영 · 인정·보상형 커뮤니티 행사 기획</p></div></div>
-      <div class="skill reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8"/></svg></div><div><span class="sn">06</span><h4>HR Ops Automation &amp; Documentation</h4><p>Apps Script 자동화 · 채용 KPI 대시보드 · 플랫폼 요구사항 정의 · 규칙 기반 판정 설계 · 정책 문서 버전 관리 · 비식별 공개 문서 재구성</p></div></div>
+      <div class="skill sub reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.5-4.5 6-4.5M15 7l2 2 4-4"/></svg></div><div><span class="sn">01</span><h4>Talent Acquisition &amp; Selection</h4><p>인력 수요 분석 · 채용 채널 탐색·비교 · 소싱 메시지 설계 · 서류 평가 기준 설계 · 시연 평가 루브릭 · 인터뷰 운영 · 평가자 캘리브레이션</p></div></div>
+      <div class="skill sub reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H4z"/><path d="M8 20h8M8 12l2 2 4-4"/></svg></div><div><span class="sn">02</span><h4>Onboarding &amp; Deployment</h4><p>대상별 온보딩 정보 구조 설계 · 숙지 검증형 온보딩 기획 · 정례 온보딩 운영 · 파일럿 배정 · 운영 매니저 배정 · 현장 운영 지원</p></div></div>
+      <div class="skill sub reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5M4 19h16M8 16v-3M12 16V9M16 16v-5"/></svg></div><div><span class="sn">03</span><h4>Performance &amp; Rewards Framework</h4><p>레벨 체계·R&amp;R 정의 · 활동 산정 기준 · 백분위 기반 승급·유지·강등 기준 설계 · 계약·온보딩 운영 타임라인</p></div></div>
+      <div class="skill sub reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div><div><span class="sn">04</span><h4>Quality &amp; Employee Relations</h4><p>이슈 유형·등급 기준 · 단계별 에스컬레이션 · 피드백·재계약·아웃보딩 면담 운영 · 정기 면담 체계 설계</p></div></div>
+      <div class="skill sub reveal"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19l6-6 4 4 6-8"/><path d="M15 9h5v5"/></svg></div><div><span class="sn">05</span><h4>Talent Development &amp; Engagement</h4><p>육성 프로그램 설계 · 교육 요구 분석 · 과제·교안 기준 수립 · 파일럿 운영 · 인정·보상형 커뮤니티 행사 기획</p></div></div>
+      <div class="skill sub reveal d1"><div class="si" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8"/></svg></div><div><span class="sn">06</span><h4>HR Ops Automation &amp; Documentation</h4><p>Apps Script 자동화 · 채용 KPI 대시보드 · 플랫폼 요구사항 정의 · 규칙 기반 판정 설계 · 정책 문서 버전 관리 · 비식별 공개 문서 재구성</p></div></div>
     </div>
 
     <p class="rsub reveal" style="margin:44px 0 4px">실무 도구 · Tools</p>
     <div class="tools">
-      <div class="tool-group reveal"><div class="tg">Documentation &amp; Collaboration</div><div class="chips"><span class="chip">Notion</span><span class="chip">Google Sheets</span><span class="chip">Google Docs</span><span class="chip">Google Forms</span><span class="chip">Google Calendar</span></div></div>
-      <div class="tool-group reveal d1"><div class="tg">Communication &amp; Learning Ops</div><div class="chips"><span class="chip">Slack</span><span class="chip">Zoom</span><span class="chip">Gmail</span><span class="chip">LMS</span><span class="chip">채용 플랫폼</span></div></div>
-      <div class="tool-group reveal d2"><div class="tg">Automation &amp; Web</div><div class="chips"><span class="chip">Google Apps Script</span><span class="chip">Claude</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">GitHub Pages</span></div></div>
+      <div class="tool-group sub reveal"><div class="tg">Documentation &amp; Collaboration</div><div class="chips"><span class="chip">Notion</span><span class="chip">Google Sheets</span><span class="chip">Google Docs</span><span class="chip">Google Forms</span><span class="chip">Google Calendar</span></div></div>
+      <div class="tool-group sub reveal d1"><div class="tg">Communication &amp; Learning Ops</div><div class="chips"><span class="chip">Slack</span><span class="chip">Zoom</span><span class="chip">Gmail</span><span class="chip">LMS</span><span class="chip">채용 플랫폼</span></div></div>
+      <div class="tool-group sub reveal d2"><div class="tg">Automation &amp; Web</div><div class="chips"><span class="chip">Google Apps Script</span><span class="chip">Claude</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">GitHub Pages</span></div></div>
     </div>
 
-    <div class="tech-bg reveal" style="margin-top:14px">
+    <div class="tech-bg glass reveal" style="margin-top:14px">
       <div class="tg">Technical Learning Context · 보조 기술 배경</div>
-      <p style="margin:0;color:var(--text-2);font-size:14px;line-height:1.8;max-width:74ch">소프트웨어공학 전공과 iOS 개발 프로젝트 경험을 바탕으로 AI/SW 교육 환경에서 강사·학습자가 경험하는 프로젝트 기반 학습의 흐름을 이해합니다.</p>
+      <p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.85;max-width:74ch">소프트웨어공학 전공과 iOS 개발 프로젝트 경험을 바탕으로 AI/SW 교육 환경에서 강사·학습자가 경험하는 프로젝트 기반 학습의 흐름을 이해합니다.</p>
       <ul>
         <li>소프트웨어공학 전공 (서일대학교)</li>
         <li>SW/AI 교육 수료 경험 (내일배움캠프 iOS 마스터 6기)</li>
@@ -1119,21 +1213,22 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 </section>
 
 <!-- ============ 06 DOCUMENTS ============ -->
-<section class="sec sec-alt" id="documents">
+<section class="sec" id="documents">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">06</span> / Selected Documents <span class="bar"></span></p>
-    <h2 class="sec-title reveal">운영 흐름을 뒷받침하는<br><span class="k-red">주요 산출물과 참고 문서</span></h2>
-    <div class="doc-note reveal"><span class="lk" aria-hidden="true">🔒</span><p>아래 산출물은 실제 업무 흐름을 기반으로 합니다. 회사 내부 정보가 포함될 수 있는 문서는 링크를 제공하지 않으며, 개인정보·연락처·내부 링크·후보자 정보·계약 조건·처우·세부 평가 내용·고객사 정보는 제거하거나 비식별화했습니다. 문서명은 공개용 표준 명칭으로 재구성했습니다.</p></div>
+    <div class="disp-title reveal" aria-hidden="true">Selected <span class="o">Docs</span></div>
+    <h2 class="sec-title reveal">운영 흐름을 뒷받침하는<br><span class="hl">주요 산출물과 참고 문서</span></h2>
+    <div class="doc-note glass reveal"><span class="lk" aria-hidden="true">🔒</span><p>아래 산출물은 실제 업무 흐름을 기반으로 합니다. 회사 내부 정보가 포함될 수 있는 문서는 링크를 제공하지 않으며, 개인정보·연락처·내부 링크·후보자 정보·계약 조건·처우·세부 평가 내용·고객사 정보는 제거하거나 비식별화했습니다. 문서명은 공개용 표준 명칭으로 재구성했습니다.</p></div>
 
     <p class="doc-sub reveal">비식별 산출물 <span class="bar"></span></p>
     <div class="doc-grid">
-      <div class="doc reveal"><div class="doc-top"><span class="dtype">Onboarding</span><span class="status redacted">Redacted</span></div><h5>내부 강사·기술튜터 온보딩 가이드</h5><p>현장 투입 전 준비사항·역할·운영 유의사항을 정리한 내부 합류 인원용 웹 가이드</p><span class="foot mute">비식별 사본 요청 시 공유</span></div>
-      <div class="doc reveal d1"><div class="doc-top"><span class="dtype">Onboarding · External</span><span class="status redacted">Redacted</span></div><h5>외부 강사·기술튜터 온보딩 가이드</h5><p>외부 단건 투입 인원이 현장 전 핵심 정보를 확인할 수 있는 웹 가이드</p><span class="foot mute">비식별 사본 요청 시 공유</span></div>
+      <div class="doc sub reveal"><div class="doc-top"><span class="dtype">Onboarding</span><span class="status redacted">Redacted</span></div><h5>내부 강사·기술튜터 온보딩 가이드</h5><p>현장 투입 전 준비사항·역할·운영 유의사항을 정리한 내부 합류 인원용 웹 가이드</p><span class="foot mute">비식별 사본 요청 시 공유</span></div>
+      <div class="doc sub reveal d1"><div class="doc-top"><span class="dtype">Onboarding · External</span><span class="status redacted">Redacted</span></div><h5>외부 강사·기술튜터 온보딩 가이드</h5><p>외부 단건 투입 인원이 현장 전 핵심 정보를 확인할 수 있는 웹 가이드</p><span class="foot mute">비식별 사본 요청 시 공유</span></div>
     </div>
 
     <p class="doc-sub reveal">내부 문서 · 원문 비공개 <span class="bar"></span></p>
     <div class="grid-2 int-groups">
-      <div class="card int-group reveal">
+      <div class="card int-group sub reveal">
         <div class="int-head"><div><h4>인력 수급·채용</h4><div class="cat">Talent Acquisition</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>인력 풀·과정 분석 대시보드</li>
@@ -1144,7 +1239,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>전형별 안내 메일 템플릿</li>
         </ul>
       </div>
-      <div class="card int-group reveal d1">
+      <div class="card int-group sub reveal d1">
         <div class="int-head"><div><h4>선발·평가</h4><div class="cat">Selection &amp; Assessment</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>서류 평가 기준안</li>
@@ -1154,7 +1249,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>신규 강사 레벨 산정 기준안</li>
         </ul>
       </div>
-      <div class="card int-group reveal">
+      <div class="card int-group sub reveal">
         <div class="int-head"><div><h4>온보딩</h4><div class="cat">Onboarding</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>신규 합류 온보딩 절차서</li>
@@ -1162,7 +1257,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>상시 온보딩 허브 기획안</li>
         </ul>
       </div>
-      <div class="card int-group reveal d1">
+      <div class="card int-group sub reveal d1">
         <div class="int-head"><div><h4>배정·현장 운영</h4><div class="cat">Staffing &amp; Deployment</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>운영 매니저 채용·배정 운영안</li>
@@ -1171,7 +1266,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>특수 과정 투입 인력 풀 선별표</li>
         </ul>
       </div>
-      <div class="card int-group reveal">
+      <div class="card int-group sub reveal">
         <div class="int-head"><div><h4>레벨·계약·보상</h4><div class="cat">Level &amp; Rewards</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>레벨별 R&amp;R 정의서</li>
@@ -1182,7 +1277,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>정산·경비 안내 가이드</li>
         </ul>
       </div>
-      <div class="card int-group reveal d1">
+      <div class="card int-group sub reveal d1">
         <div class="int-head"><div><h4>품질·아웃보딩</h4><div class="cat">Quality &amp; Offboarding</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>이슈·아웃보딩 판단 기준안</li>
@@ -1191,7 +1286,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>정기 면담 체계 개선안</li>
         </ul>
       </div>
-      <div class="card int-group reveal">
+      <div class="card int-group sub reveal">
         <div class="int-head"><div><h4>육성·리텐션</h4><div class="cat">Development &amp; Engagement</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>강사 육성 프로세스 운영안</li>
@@ -1200,7 +1295,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <li>네트워킹 데이 운영안</li>
         </ul>
       </div>
-      <div class="card int-group reveal d1">
+      <div class="card int-group sub reveal d1">
         <div class="int-head"><div><h4>운영 체계·시스템</h4><div class="cat">HR Operations</div></div><span class="status internal">Internal</span></div>
         <ul class="int-list">
           <li>L&amp;D 파트 R&amp;R 정의서</li>
@@ -1219,14 +1314,15 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <section class="sec" id="resume">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="num">07</span> / Resume <span class="bar"></span></p>
-    <h2 class="sec-title reveal"><span class="en">L&amp;D Operations</span><br><span class="dim" style="font-size:.66em">지원 이력서</span></h2>
+    <div class="disp-title reveal" aria-hidden="true">Re<span class="g">sume.</span></div>
+    <h2 class="sec-title reveal">L&amp;D · HRD <span class="dim">지원 이력서</span></h2>
     <div class="resume-grid" style="margin-top:30px">
-      <div class="reveal">
+      <div class="glass reveal">
         <p class="rsub">지원 직무 · Target Roles</p>
         <div class="pill-list">
-          <span class="pill on">L&amp;D Operations</span><span class="pill">L&amp;D Coordinator</span><span class="pill">HRD Operations</span>
-          <span class="pill">Talent Development</span><span class="pill">Education Operations Manager</span><span class="pill">Training Program Coordinator</span>
-          <span class="pill">교육 운영 PM</span><span class="pill">교육 인력 운영 담당자</span>
+          <span class="pill on">L&amp;D Manager</span><span class="pill on">HRD 담당자</span><span class="pill">인재개발 · 조직개발</span><span class="pill">Talent Acquisition · Sourcing</span>
+          <span class="pill">Talent Development</span><span class="pill">HRD Operations</span><span class="pill">L&amp;D Coordinator</span>
+          <span class="pill">교육 인력 운영 담당자</span>
         </div>
         <p class="rsub" style="margin-top:30px">학력 · Education</p>
         <div class="rec">
@@ -1239,7 +1335,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
           <div class="rec-item"><div class="l"><div class="t">서일대학교 · AI융합콘텐츠학과 조교</div></div><div class="r">2023.02 – 2025.02</div></div>
         </div>
       </div>
-      <div class="reveal d1">
+      <div class="glass reveal d1">
         <p class="rsub">핵심 역량 요약 · Core Capabilities</p>
         <ul class="cap-lines">
           <li>인력 풀 데이터 분석 기반 채용 우선순위 도출 및 채널 비교·소싱</li>
@@ -1265,26 +1361,16 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <!-- ============ CONTACT ============ -->
 <section class="sec contact" id="contact">
   <div class="wrap">
-    <div class="contact-card reveal">
-      <div class="cglow" aria-hidden="true">
-        <div class="bloom"></div>
-        <svg viewBox="0 0 400 400" fill="none">
-          <circle cx="200" cy="200" r="198" stroke="#3a2a2a" stroke-width="1" stroke-dasharray="1.5 8"/>
-          <circle cx="200" cy="200" r="150" stroke="#3a2a2a" stroke-width="1"/>
-          <path d="M200 50 A150 150 0 0 1 350 200" stroke="#B83D3D" stroke-width="1.3" opacity=".6"/>
-          <circle cx="200" cy="50" r="3.5" fill="#B83D3D"/>
-        </svg>
-      </div>
-      <div class="cmarks" aria-hidden="true"><span class="tl"></span><span class="br"></span></div>
+    <div class="contact-card glass reveal">
       <div class="contact-inner">
         <div>
-          <p class="eyebrow" style="margin-bottom:20px"><span class="num">→</span> Contact</p>
-          <h2>사람이 역할에 집중할 수 있도록,<br><span class="en">운영의 기준을 만듭니다.</span></h2>
+          <p class="eyebrow" style="margin-bottom:20px"><span class="num">→</span> Contact <span class="bar"></span></p>
+          <h2>사람이 역할에 집중할 수 있도록,<br><span class="hl">운영의 기준을 만듭니다.</span></h2>
           <p>교육 인력이 안정적으로 합류하고, 명확한 기준 안에서 평가받고, 다음 단계로 성장할 수 있는 환경을 만들고 싶습니다. 인력 수급부터 온보딩·제도·품질·육성까지 이어온 경험을 바탕으로 L&amp;D/HRD 영역에서 더 나은 학습 환경을 만드는 실무자로 성장하겠습니다.</p>
         </div>
         <div class="contact-info">
           <div class="ci"><span class="k">Name</span> Lee Buyong · 이부용</div>
-          <div class="ci"><span class="k">Role</span> L&amp;D Operations</div>
+          <div class="ci"><span class="k">Role</span> L&amp;D Manager · HRD</div>
           <a class="ci" href="mailto:dqd001@naver.com"><span class="k">Email</span> dqd001@naver.com <span class="arw">↗</span></a>
           <a class="ci" href="https://leebuyong.github.io/" target="_blank" rel="noopener"><span class="k">GitHub</span> leebuyong.github.io <span class="arw">↗</span></a>
           <a class="ci" href="https://drive.google.com/file/d/1NHpi_lGvRX0fazJGINbyFae2DOwn_GFJ/view?usp=sharing" target="_blank" rel="noopener"><span class="k">Resume</span> PDF 이력서 <span class="arw">↗</span></a>
@@ -1296,7 +1382,7 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 
 <footer>
   <div class="wrap foot-inner">
-    <a href="#intro" class="brand"><span class="lock"><span class="name">Lee Buyong</span><span class="role">포트폴리오</span></span></a>
+    <a href="#intro" class="brand">이부용<span class="en-n">(LeeBuYong)</span> 포트폴리오</a>
     <p>© 2026 Lee Buyong. All rights reserved.<br>Operational materials have been redacted, de-identified, or reconstructed to protect confidential information.</p>
   </div>
 </footer>
@@ -1304,124 +1390,47 @@ footer{border-top:1px solid var(--border-soft);padding-block:30px}
 <script>
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && window.matchMedia('(pointer:fine)').matches;
 
-  /* reveal on scroll */
+  /* reveal */
   var reveals = document.querySelectorAll('.reveal:not(.in)');
-  if(reduce || !('IntersectionObserver' in window)){
-    reveals.forEach(function(r){r.classList.add('in')});
-  } else {
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  if(reduce || !('IntersectionObserver' in window)){ reveals.forEach(function(r){r.classList.add('in')}); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.1, rootMargin:'0px 0px -6% 0px'});
     reveals.forEach(function(r){io.observe(r)});
   }
-
-  /* nav bg on scroll */
-  var nav = document.getElementById('nav');
-  var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 24); };
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
 
   /* scrollspy */
   var links = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
   var map = {}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
   var setActive = function(a){ links.forEach(function(l){l.classList.remove('active')}); if(a) a.classList.add('active'); };
   if('IntersectionObserver' in window){
-    var spy = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting) return;
-        var id = e.target.id;
-        // case detail sections keep "Case Studies" active
-        if(id.indexOf('case-') === 0) setActive(map['cases']);
-        else if(map[id]) setActive(map[id]);
-      });
-    },{rootMargin:'-45% 0px -50% 0px'});
-    Object.keys(map).forEach(function(id){ var el=document.getElementById(id); if(el) spy.observe(el); });
-    document.querySelectorAll('section[id^="case-"]').forEach(function(el){ spy.observe(el); });
+    var spy = new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return; var id=e.target.id;
+      if(id.indexOf('case-')===0) setActive(map['cases']); else if(id==='about') setActive(map['intro']); else if(id==='differentiator') setActive(map['system']); else if(map[id]) setActive(map[id]); }); },{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('section[id]').forEach(function(el){ spy.observe(el); });
   }
 
-  /* scroll progress bar */
+  /* progress */
   var prog = document.getElementById('progress');
-  if(prog){
-    var updateProg = function(){
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      var pct = h > 0 ? (window.scrollY / h) * 100 : 0;
-      prog.style.width = pct + '%';
-    };
-    updateProg(); window.addEventListener('scroll', updateProg, {passive:true});
-    window.addEventListener('resize', updateProg);
-  }
-
-  var fine = window.matchMedia && window.matchMedia('(pointer:fine)').matches;
-
-  /* hero photo mouse parallax */
-  if(!reduce && fine){
-    var hero = document.getElementById('intro');
-    var frame = hero && hero.querySelector('.photo-frame');
-    var glow = hero && hero.querySelector('.photo-glow');
-    if(frame){
-      hero.addEventListener('mousemove', function(e){
-        var r = hero.getBoundingClientRect();
-        var dx = (e.clientX - r.left)/r.width - .5;
-        var dy = (e.clientY - r.top)/r.height - .5;
-        frame.style.transform = 'translate('+(dx*16)+'px,'+(dy*16-4)+'px)';
-        if(glow) glow.style.transform = 'translate('+(dx*26)+'px,'+(dy*26)+'px)';
-      });
-      hero.addEventListener('mouseleave', function(){
-        frame.style.transform = ''; if(glow) glow.style.transform = '';
-      });
-    }
-  }
-
-  /* pointer tilt on case preview cards */
-  if(!reduce && fine){
-    document.querySelectorAll('.pcard').forEach(function(card){
-      card.addEventListener('pointermove', function(e){
-        var r = card.getBoundingClientRect();
-        var px = (e.clientX - r.left)/r.width - .5;
-        var py = (e.clientY - r.top)/r.height - .5;
-        card.classList.add('tilting');
-        card.style.transform = 'perspective(760px) rotateX('+(-py*5)+'deg) rotateY('+(px*5)+'deg) translateY(-2px)';
-      });
-      card.addEventListener('pointerleave', function(){
-        card.classList.remove('tilting');
-        card.style.transform = '';
-      });
-    });
-  }
+  var up = function(){ var h=document.documentElement.scrollHeight-window.innerHeight; prog.style.width=(h>0?window.scrollY/h*100:0)+'%'; };
+  up(); window.addEventListener('scroll', up, {passive:true}); window.addEventListener('resize', up);
 
   /* count-up */
   var counts = document.querySelectorAll('.count');
-  var runCount = function(el){
-    var target = parseInt(el.getAttribute('data-count'),10) || 0;
-    if(reduce){ el.textContent = target; return; }
-    var start = null, dur = 1200;
-    var step = function(ts){
-      if(!start) start = ts;
-      var p = Math.min((ts-start)/dur,1);
-      var eased = 1 - Math.pow(1-p,3);
-      el.textContent = Math.round(target*eased);
-      if(p<1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
+  var run = function(el){ var t=parseInt(el.getAttribute('data-count'),10)||0; if(reduce){el.textContent=t;return;}
+    var s=null; var step=function(ts){ if(!s) s=ts; var p=Math.min((ts-s)/1300,1); el.textContent=Math.round(t*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
   if('IntersectionObserver' in window && !reduce){
-    var co = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); co.unobserve(e.target); } });
-    },{threshold:.6});
-    counts.forEach(function(c){ c.textContent='0'; co.observe(c); });
-  } else {
-    counts.forEach(function(c){ runCount(c); });
+    var co = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(e.target); co.unobserve(e.target); } }); },{threshold:.5});
+    counts.forEach(function(c){ co.observe(c); });
   }
 
-  /* mobile overlay menu */
-  var burger = document.getElementById('burger');
-  var overlay = document.getElementById('overlay');
-  var open = function(){ overlay.classList.add('open'); burger.setAttribute('aria-expanded','true'); burger.setAttribute('aria-label','메뉴 닫기'); document.body.style.overflow='hidden'; };
-  var close = function(){ overlay.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','메뉴 열기'); document.body.style.overflow=''; };
-  burger.addEventListener('click', function(){ overlay.classList.contains('open') ? close() : open(); });
-  overlay.addEventListener('click', function(e){ if(e.target===overlay) close(); });
+  /* mobile menu */
+  var burger=document.getElementById('burger'), overlay=document.getElementById('overlay');
+  var open=function(){ overlay.classList.add('open'); burger.setAttribute('aria-expanded','true'); burger.setAttribute('aria-label','메뉴 닫기'); document.body.style.overflow='hidden'; };
+  var close=function(){ overlay.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','메뉴 열기'); document.body.style.overflow=''; };
+  burger.addEventListener('click',function(){ overlay.classList.contains('open')?close():open(); });
   overlay.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && overlay.classList.contains('open')) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && overlay.classList.contains('open')) close(); });
 })();
 </script>
 </body>
